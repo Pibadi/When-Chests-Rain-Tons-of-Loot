@@ -10,7 +10,7 @@ The mod works with the plain game. The Sandbox & Looks DLC is not needed (if you
 
 ## Download
 
-The first public build is in final testing. It will be on the [Releases](../../releases) page as one zip file with an installer.
+The first public release will be version 1.0, "The Depths" (see below). When it is ready, it will be on the [Releases](../../releases) page as one zip file with an installer.
 
 ## What the mod adds
 
