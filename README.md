@@ -4,35 +4,138 @@
 
 # Treasury
 
-Treasury is a big content mod for **When Chests Rain Tons of Loot**. The base game ends at stage 20. With the mod you get ten more stages with their own bosses, elite monsters, six more gear slots per hero, gear sets, 143 new cards, item tiers above Legendary and almost 200 new skill-tree nodes. All of it plays like the original game: same slimes, same chests, same warband, just a lot more to chase.
+Treasury is a big content mod for **When Chests Rain Tons of Loot**. The base game ends at stage 20. The mod adds ten more stages with their own bosses, and after them the Depths: an endless climb with keys, Guardians and loot that keeps getting better.
 
-The mod works with the plain game. The Sandbox & Looks DLC is not needed (if you own it, you get one small extra, see below). All texts are in English and Russian and follow the game's language.
+It plays like the original game: same slimes, same chests, same warband, just a lot more to chase. It works with the plain game (the Sandbox & Looks DLC is not needed), and all texts are in English and Russian.
 
-## Download
+<p align="center"><a href="../../releases/latest"><b>Download version 1.0.0</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
 
-The first public release will be version 1.0, "The Depths" (see below). When it is ready, it will be on the [Releases](../../releases) page as one zip file with an installer.
+| | Base game | With Treasury |
+|---|---|---|
+| Stages | 20 | 30, then the endless Depths |
+| Gear slots per hero | 3 | 9 |
+| Tiers above Legendary | none | 6 |
+| Forge | up to +10 | up to +100 |
+| Card slots | 5 | 10 |
+| Run time cap | 90 s | 240 s |
+| After the last boss | the end | Depths, Constellations, runes, feats |
 
-## What the mod adds
+## Contents
 
-### Elite monsters, new slimes and events
+- [New in 1.0: The Depths](#new-in-10-the-depths): the Depths, depth loot, Constellations, runes, feats and the Chronicle
+- [Everything else the mod adds](#everything-else-the-mod-adds): stages 21–30, elites and events, the Bestiary, gear, cards, the skill tree
+- [Keys](#keys) · [Installation](#installation) · [Removal](#removal) · [Good to know](#good-to-know) · [License](#license)
 
-<img src="images/elites.png" alt="Elites with their name plates" width="100%">
+## New in 1.0: The Depths
 
-- **Elites.** Any slime can show up as a **Champion** (from stage 2), a **Rare** (from stage 4) or a **Named** monster (from stage 6). Elites are bigger, tougher, pay more gold and drop bags with items. A plate above each one shows its rank and affixes.
-- **15 affixes**: Fast, Armored, Stoneskin, Vampire, Splitter, Teleport, Bubble Shield, Frost, Ghost, Greedy, Vengeful, Summoner, Golden, Bottomless and Elusive.
-- **25 new slime kinds** with their own habits. The Sapphire slime runs off the field but pays 50 times the gold, the Slime Prince grows into a king after 10 seconds, the Nugget knocks out a coin with every hit.
-- **60 named monsters**, each with a name, colours and a fixed set of affixes.
-- **7 map events**: Goblin Raid, Elite Pack, Loot Meteor, Blood Moon, Caravan, Treasure Portal and Legend Hunt. Up to three events per run.
+Version 1.0 turns the end of stage 30 into an endless climb. It comes in five parts.
 
-<img src="images/goblin-raid.png" alt="Goblin Raid" width="100%">
+<img src="images/h-depths.png" alt="The Depths" width="100%">
 
-- **Bestiary** (key **B** in a run and in the camp): every kind, named monster and affix you have met, with counters. The mod's monsters, bosses and events also get pages in the game's own Adventure Book.
+Beat the Last Warden on stage 30 and you get your first depth key. A depth is a run on any stage from 21 to 30 with a key chosen. Depth 1 is as hard as stage 30, and every next depth gives the monsters 17 % more health and pays 12 % more gold.
 
-<img src="images/bestiary.png" alt="Bestiary" width="100%">
+The stage's boss becomes the Guardian of the depth. Beat it quickly and your key goes up to three depths deeper; fail and the key cracks one depth down. The plain key of depth 1 never cracks, so you can always go back in.
 
-### Stages 21–30 and ten bosses
+<img src="images/keyring.png" alt="The Keyring" width="100%">
 
-After the stage 20 boss the map opens the **Echoes**: night versions of the old maps, each with a new boss and its own tricks.
+- **Faster is deeper.** More than half of the Guardian fight time left: +3 depths. More than a quarter: +2. Otherwise +1.
+- **Keys.** A cleared key turns into the deeper one right away. In plain runs on stages 21–30 the bosses drop new keys half the time.
+- **The Keyring** (key **B**, section 4 "Depths") holds up to 12 keys, 14 with feats. Choose the key for the next run, reroll its modifiers for gold or throw it away.
+- **Item find** grows by 2 % per depth.
+- **Modifiers.** A key carries up to three of them. Each one makes the depth harder and pays more gold, plus half as much item find:
+
+| Modifier | Effect | Gold |
+|---|---|---|
+| Thick-Skinned | monsters have +50 % health | +25 % |
+| Stubborn Guardian | the Guardian has double health | +30 % |
+| Swift | monsters move 30 % faster | +20 % |
+| Ironclad | monsters take 20 % less damage | +25 % |
+| Darkness | heroes attack 15 % slower | +20 % |
+| Elite Parade | three times as many elites | +30 % |
+| Storm | two more events in the run | +20 % |
+| Hurry | the Guardian fight clock runs a third faster | +25 % |
+| Healers | every elite is a Vampire | +20 % |
+| Short Night | 20 s less run time | +25 % |
+
+<img src="images/h-depth-loot.png" alt="Depth loot" width="100%">
+
+Every item found in a depth carries its seal: +1 % to all of the item's numbers per depth. An item from depth 40 is 40 % stronger than the same item from depth 1.
+
+The deeper you go, the more often items drop with a tier. The Guardian always leaves a Legendary item, and from depth 25 on it can leave the sixth tier, **Abyssal**, which exists only down there.
+
+<img src="images/depth-run.png" alt="A run in depth 5" width="100%">
+
+- **Tier chance** +1 % per depth (up to +50 %), and the higher tiers come more often too.
+- **Abyssal items**: 10 % from a Guardian on depth 25, +1 % per depth after that, up to 35 %. ×2.4 to all numbers and six tier affixes.
+- **Runes from the Guardian**: 1 rune, plus one more for every 10 depths (up to 4).
+
+<img src="images/h-constellations.png" alt="Constellations" width="100%">
+
+Once the Last Warden is beaten, every kill in a run gives Constellation experience: 1 for a slime, more for elites and bosses, and more again in the Depths. Levels never end, and each one gives a point.
+
+Points go into twenty properties in four constellations (key **B**, section 5): Might, Time, Fortune and Wealth. Four properties in each grow to 50 points, the fifth has no limit and slowly approaches its cap. You can take all points back for gold and spend them again.
+
+<img src="images/constellations.png" alt="Constellations" width="100%">
+
+| Constellation | Per point (up to 50) | No limit |
+|---|---|---|
+| Might | +1 % damage, +0.2 % crit chance, +2 % crit damage, +1 % boss damage | Endless Fury: up to +60 % damage |
+| Time | +0.4 s run time, +1 % ultimate charge, +1 % Guardian fight time, −0.5 % elite health | Endless Night: up to +30 s run time |
+| Fortune | +1 % item bag chance, +0.2 % tier chance, +1 % depth seal, +0.5 % key chance | Fortune's Favor: up to +50 % rarity luck |
+| Wealth | +2 % kill gold, +2 % Oridecon, +1 % chest bonus, +1 % card chance | Bottomless Greed: up to +100 % kill gold |
+
+<img src="images/h-runes.png" alt="Runes and runewords" width="100%">
+
+Epic, Legendary and tiered items can drop with sockets. Runes drop from elites on stages 21–30 and in the Depths, and every Guardian leaves at least one. Outside the Depths only minor runes drop; middle runes come from depth 5 and great runes from depth 20.
+
+There are 15 runes in three rows: minor, middle and great. A rune adds a line to the item, and which line depends on whether it sits in a weapon, in armor or in jewelry. Put the right runes in the right order into an item with exactly that many sockets and they form a runeword with lines of its own on top.
+
+<img src="images/runes.png" alt="The Rune Altar" width="100%">
+
+- **Sockets** on a fresh drop: Epic 0–1, Legendary 1–2, tiered 2–3.
+- **Rune drops** from elites: Champion 2 %, Rare 6 %, Named 20 %. A Guardian leaves 1 rune, plus one more for every 10 depths (up to 4).
+- **Rune strength.** A minor rune gives 40 % of what its line is worth on a Legendary item, a middle one 70 %, a great one 110 %. Runes only give lines that work for every hero: attack speed, crit chance, crit damage, boss damage, damage to Kings and Stones, kill gold, item bag chance and ultimate charge.
+- **12 runewords** of two or three runes. Six of them also give the whole warband a bonus while the item is worn: Sprout (+10 % item bag chance), Miser (+25 % kill gold), Thunderstorm (+10 % damage), Eternal Watch (+15 s run time), Crown of the Abyss (+15 % kill gold) and Everstar (+10 % damage).
+- **The Rune Altar** (key **B**, section 6 "Runes"):
+  - put a rune into a free socket;
+  - take the last rune out for 1M, 4M or 16M gold (minor, middle, great), and the rune comes back;
+  - join three of the same rune into the next one in the list (the Star cannot be joined);
+  - punch one more socket: 5M gold for the first, four times more for each next one, up to 1 socket on an Epic item, 2 on a Legendary and 3 on a tiered one.
+- A salvaged item gives its runes back. The gold spent at the altar comes back when you remove the mod.
+
+<img src="images/h-feats.png" alt="Feats and the Chronicle" width="100%">
+
+The mod has 60 feats of its own in six groups of ten: Depths, Bosses, Loot, Runes, Bestiary and Stars. They check themselves, and whatever your save has already done counts at once. Feats live only inside the mod and never touch Steam achievements.
+
+Each feat is worth 10, 25 or 50 points, 1430 in all. Points bring titles, more kill gold and extra Keyring slots, and the Chronicle next to the feats keeps your records.
+
+<img src="images/feats.png" alt="Feats" width="100%">
+
+Feats are in section 7 of screen **B**. Rewards:
+
+- **Titles**: Seeker (50 points), Pathfinder (200), Treasure Hunter (400), Depth Conqueror (700), Keeper of the Treasury (1000), and Legend of the Treasury for all 60 feats.
+- **+1 % kill gold** for every 10 feats, up to +6 %.
+- **One more Keyring slot** at 300 points and another at 800, up to 14 keys.
+- **A golden frame** for screen B once all 60 feats are done.
+
+The **Chronicle** is the last tab of the feats section (**A** / **D** to get there):
+
+<img src="images/chronicle.png" alt="The Chronicle" width="100%">
+
+- the deepest depth cleared, with the time left and the date;
+- the fastest Guardian from depth 10 on;
+- the richest run, and the most kills and crits in one run, each with its stage or depth and the date;
+- totals: runs, depths, Guardians, Abyssal items, runes, runewords, Constellation level and the Bestiary.
+
+## Everything else the mod adds
+
+<img src="images/h-echoes.png" alt="Stages 21–30" width="100%">
+
+After the stage 20 boss the world map opens the **Echoes**: night versions of the old maps with ten new stages. Each one ends with a new boss that has its own tricks.
+
+Every boss has its own boss card. Endless mode and the "game finished" achievement still count the game's 20 stages.
+
+<img src="images/map-echo.png" alt="An Echo stage on the world map" width="100%">
 
 | Stage | Boss | What it does |
 |---|---|---|
@@ -47,67 +150,90 @@ After the stage 20 boss the map opens the **Echoes**: night versions of the old 
 | 29 | Crystal Colossus | a mirror shell blocks damage 4 seconds out of 10 |
 | 30 | Last Warden | three phases that borrow the tricks of the earlier bosses |
 
-Every boss has its own boss card. Endless mode and the "game finished" achievement still count the game's 20 stages.
+<img src="images/h-elites.png" alt="Elites and events" width="100%">
 
-<img src="images/map-echo.png" alt="An Echo stage on the world map" width="100%">
+Any slime can show up as a **Champion** (from stage 2), a **Rare** (from stage 4) or a **Named** monster (from stage 6). Elites are bigger and tougher, pay more gold and drop bags with items, and a plate above each one shows its rank and affixes.
 
-### Gear and loot
+Twenty-five new slime kinds have their own habits. The Sapphire slime runs off the field but pays 50 times the gold, the Slime Prince grows into a king after 10 seconds, and the Nugget knocks out a coin with every hit.
+
+<img src="images/elites.png" alt="Elites with their name plates" width="100%">
+
+- **15 affixes**: Fast, Armored, Stoneskin, Vampire, Splitter, Teleport, Bubble Shield, Frost, Ghost, Greedy, Vengeful, Summoner, Golden, Bottomless and Elusive.
+- **60 named monsters**, each with a name, colours and a fixed set of affixes.
+- **7 map events**: Goblin Raid, Elite Pack, Loot Meteor, Blood Moon, Caravan, Treasure Portal and Legend Hunt. Up to three events per run.
+
+<img src="images/goblin-raid.png" alt="Goblin Raid" width="100%">
+
+<img src="images/h-bestiary.png" alt="Bestiary" width="100%">
+
+Press **B** in a run or in the camp to open the Bestiary. It lists every kind, named monster and affix you have met, with counters, and the mod's monsters, bosses and events also get pages in the game's own Adventure Book.
+
+The same screen holds the Keyring, the Constellations, the Rune Altar, the feats with the Chronicle and the mod's settings, so everything new is one key away.
+
+<img src="images/bestiary.png" alt="Bestiary" width="100%">
+
+<img src="images/h-gear.png" alt="Gear and tiers" width="100%">
+
+Every hero gets nine gear slots instead of three: armor, helmet, two rings, gloves and a belt on top of the weapon and two charms. Each new slot has its own stat: boss damage, crit chance, gold or item find, attack speed or run time.
+
+There are 8 gear sets with bonuses for 2, 3 and 5 pieces, 10 Legendary items with special powers and six tiers above Legendary. The forge goes up to +100 instead of +10.
 
 <img src="images/warband.png" alt="Nine gear slots and a set item" width="100%">
 
-- **Nine gear slots per hero** instead of three: armour, helmet, two rings, gloves and a belt on top of the weapon and two charms. Every new slot has its own stat: boss damage, crit chance, gold or item find, attack speed, run time.
-- **8 gear sets** with bonuses for 2, 3 and 5 pieces, and **10 Legendary items** with special powers.
-- **Five tiers above Legendary**: Mythic, Ancient, Celestial, Astral and Primordial. Each tier raises the numbers and adds its own affixes.
-- **The forge goes to +100** instead of +10.
-- **More loot overall**: Legendary items from stage 7, a guaranteed best-rarity bag every 15 bags, more bags and better tier chances.
+| Tier | Numbers | Tier affixes | Where from |
+|---|---|---|---|
+| Mythic | ×1.15 | 1 | any Legendary drop |
+| Ancient | ×1.3 | 2 | any Legendary drop |
+| Celestial | ×1.5 | 3 | any Legendary drop |
+| Astral | ×1.7 | 4 | any Legendary drop |
+| Primordial | ×2.0 | 5 | any Legendary drop |
+| Abyssal | ×2.4 | 6 | only the Guardians of the Depths, from depth 25 |
 
-### Cards
+More loot overall: Legendary items from stage 7, a guaranteed best-rarity bag every 15 bags, more bags and better tier chances.
+
+<img src="images/h-cards.png" alt="Cards" width="100%">
+
+The mod adds 143 new cards with their own paintings: 80 family cards (16 of them Mythic, dropped only by the mod's special monsters), 10 boss cards and more.
+
+Every card, the game's included, now levels up to X: extra copies past 3 stars keep counting. The deck opens from stage 1 and grows to 10 card slots.
 
 <img src="images/cards.png" alt="Some of the mod's cards" width="100%">
 
-- **143 new cards** with their own paintings: 80 family cards (16 of them Mythic, dropped only by the mod's special monsters), 10 boss cards and more.
-- **Card levels up to X** for every card, the game's included: extra copies past 3 stars keep counting.
-- **Deck from stage 1** and up to **10 card slots**.
+<img src="images/h-tree.png" alt="Skill tree and shop" width="100%">
 
-### Skill tree, shop and runs
+The skill tree gets 193 new nodes in many lines: warband, forge, bestiary, living world, echoes, hourglass, arsenal, treasure hunting, deck and more. Many of them change how a run plays instead of adding a plain stat; for example, a new pack arrives when the field is cleared early.
 
-- **193 new nodes** in many lines: warband, forge, bestiary, living world, echoes, hourglass, arsenal, treasure hunting, deck and more. Many of them do something in the run instead of adding a plain stat, for example a new pack arrives when the field is cleared early.
-- **Places for extra gold**: five Masteries with 120 levels each, the Vault, Heat mode with stars and the Ore Convoy.
-- **30 new wares** in the shop, including three for the forge.
-- Runs are **60 seconds longer**, the run time cap is 240 seconds.
+Spare gold has places to go: five Masteries with 120 levels each, the Vault, Heat mode with stars and the Ore Cart. The shop gets 30 new wares, three of them for the forge, and every run is 60 seconds longer.
 
 <img src="images/tree.png" alt="New skill-tree lines" width="100%">
 
-### Comfort and safety
+<img src="images/h-comfort.png" alt="Comfort and safety" width="100%">
 
-- **Settings in the game** (key B, the Settings section): elite chance, new kinds, events, loot rates and node prices in a new game.
-- **Your save is safe.** The installer backs up the save. The mod copies it again the first time a new mod version loads and after every game update. If a game update breaks part of the mod, a line on the title screen tells you so.
-- **Clean removal with a refund.** Before you uninstall, the mod gives back the gold, cores and ore you spent on its content and removes its data from the save.
-- **Achievements stay fair.** The mod's content does not unlock achievements. The only exception are the three "first step" ones (first skill, first card, first item).
+The installer backs up your save, and the mod copies it again the first time a new mod version loads and after every game update. If a game update breaks part of the mod, a line on the title screen tells you so.
+
+Before you uninstall, the mod gives back the gold, Slime Cores and Oridecon you spent on its content and removes its data from the save. The mod's content does not unlock achievements; the only exceptions are the three "first step" ones (first skill, first card, first item).
+
+- **Settings in the game** (key **B**, section 8 "Settings"): elite chance, new kinds, events, loot rates and node prices in a new game.
 - **Sandbox & Looks DLC owners** get a mod panel in the sandbox menu: call an elite or a named monster, start an event, drop bags, try on a set. The mod never touches the DLC check.
 
-## Coming in 1.0: The Depths
+## Keys
 
-Version 1.0 turns the end of stage 30 into an endless climb.
-
-<img src="images/keyring.png" alt="The Keyring" width="100%">
-
-1. **The Depths.** Beat the Last Warden and you get your first depth key. Each depth makes the monsters 17 % tougher and pays 12 % more gold. Keys carry modifiers such as Thick-Skinned, Elite Parade, Storm or Short Night: the run gets harder and the loot gets better. Beat the depth's Guardian quickly and your key goes 1 to 3 depths deeper. Lose and it cracks one depth down. You keep up to 12 keys in the Keyring and can reroll their modifiers for gold.
-2. **Depth loot.** Items found in a depth carry its seal: +1 % to all their numbers per depth. Tiers drop more often the deeper you go, and from depth 25 the Guardians can drop a sixth tier, **Abyssal**.
-3. **Mastery.** After stage 30 every kill gives Mastery experience. Levels never end, points go into four constellations: Might, Time, Luck and Wealth.
-4. **Runes and runewords.** Sockets in gear, 15 runes in three rows, 12 runewords and a rune altar to socket, remove and combine them.
-5. **Feats and the Chronicle.** 60 feats with rewards (they do not touch Steam achievements) and a record table for each warband.
-
-If there is time: Depth Lords on depths 10, 25, 50 and 100, a weekly depth, and a loot filter.
-
-The Depths and the depth seal are already written and pass their tests. The other parts follow in this order.
-
-<img src="images/depth-run.png" alt="A run in depth 5" width="100%">
+| Key | What it does |
+|---|---|
+| **B** | opens the mod's screen, in a run and in the camp. Sections: 1 Kinds, 2 Named, 3 Affixes, 4 Depths (the Keyring), 5 Constellations, 6 Runes (the altar), 7 Feats (and the Chronicle), 8 Settings |
+| **1–8**, **Tab** | switch sections |
+| **W A S D** or arrows | move the selection. Feats: **A** / **D** switch the group, the last one is the Chronicle |
+| **Enter** | Keyring: choose or clear a key. Constellations: spend a point (**Shift+Enter**: ten). Altar: put the rune in |
+| **R** | Keyring: reroll a key's modifiers. Constellations: press twice to take all points back |
+| **X** | Keyring: throw a key away. Altar: take the last rune out |
+| **C** | Altar: join three of the same rune into the next one |
+| **P** | Altar: punch one more socket |
+| **B** / **Esc** | close |
 
 ## Installation
 
 1. Quit the game.
-2. Unpack the zip from [Releases](../../releases) into any folder and run `Install.cmd`. It finds the game through Steam, backs up your save to `Documents\ChestsRainTreasury\backups` and adds the BepInEx 5.4.23.6 loader and the mod to the game folder. The game's own files are not changed.
+2. Download the zip from [Releases](../../releases), unpack it into any folder and run `Install.cmd`. It finds the game through Steam, backs up your save to `Documents\ChestsRainTreasury\backups` and adds the BepInEx 5.4.23.6 loader and the mod to the game folder. The game's own files are not changed.
 3. Start the game through Steam as usual.
 
 Run `Install.cmd` again to update. If the game is installed somewhere Steam does not list, use `Install.cmd -GamePath "D:\path\to\When Chests Rain Tons of Loot"`.
@@ -115,7 +241,7 @@ Run `Install.cmd` again to update. If the game is installed somewhere Steam does
 ## Removal
 
 1. Open `<game folder>\BepInEx\config\local.chestsrain.mods.cfg` and set `PrepareForRemoval = true`.
-2. Start the game, wait for the main menu and quit. The mod refunds what you spent on its content.
+2. Start the game, wait for the main menu and quit. The mod refunds what you spent on its content, including the gold for key rerolls, Constellation resets and the rune altar, and clears its data from the save.
 3. Run `Uninstall.cmd`. It backs up your save again and removes everything `Install.cmd` added.
 
 `Uninstall.cmd -Force` removes the mod without the refund. `Uninstall.cmd -RestoreSave` also puts back the save from the moment of installation (all progress since then is lost).
@@ -125,6 +251,7 @@ Run `Install.cmd` again to update. If the game is installed somewhere Steam does
 - Windows, Steam version of the game. Tested on the current Steam build (Unity 6000.0.46f1).
 - Steam Cloud keeps working: the mod's data lives inside the game's own save. If you play on another computer, install the mod there too, otherwise the game there drops the mod's content.
 - This is a fan mod. It is not made or endorsed by the developers of the game.
+- What comes next: Lords of the Depths, a workshop for your items, slime companions, stages 31–40 and weekly trials. See the [roadmap](ROADMAP.md).
 
 ## License
 
