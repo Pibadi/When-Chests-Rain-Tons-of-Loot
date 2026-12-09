@@ -8,7 +8,7 @@ Treasury is a big content mod for **When Chests Rain Tons of Loot**. The base ga
 
 It plays like the original game: same slimes, same chests, same warband, just a lot more to chase. It works with the plain game (the Sandbox & Looks DLC is not needed), and all texts are in English and Russian.
 
-<p align="center"><a href="../../releases/latest"><b>Download version 1.0.0</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
+<p align="center"><a href="../../releases/latest"><b>Download version 1.1.0</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
 
 | | Base game | With Treasury |
 |---|---|---|
@@ -18,13 +18,75 @@ It plays like the original game: same slimes, same chests, same warband, just a 
 | Forge | up to +10 | up to +100 |
 | Card slots | 5 | 10 |
 | Run time cap | 90 s | 240 s |
-| After the last boss | the end | Depths, Constellations, runes, feats |
+| After the last boss | the end | Depths, Lords, Constellations, runes, feats |
 
 ## Contents
 
+- [New in 1.1: Lords of the Depths](#new-in-11-lords-of-the-depths): four Lords with trophies and cards, the key of the week, new key modifiers
 - [New in 1.0: The Depths](#new-in-10-the-depths): the Depths, depth loot, Constellations, runes, feats and the Chronicle
 - [Everything else the mod adds](#everything-else-the-mod-adds): stages 21–30, elites and events, the Bestiary, gear, cards, the skill tree
 - [Keys](#keys) · [Installation](#installation) · [Removal](#removal) · [Good to know](#good-to-know) · [License](#license)
+
+## New in 1.1: Lords of the Depths
+
+Version 1.1 puts landmarks on the way down: four Lords with their own tricks, trophies and cards, a key of the week and four new key modifiers.
+
+<img src="images/h-lords.png" alt="Lords of the Depths" width="100%">
+
+Four Lords wait at depths 10, 25, 50 and 100. A Lord takes the Guardian's place in its depth: a new boss with its own look, more health and two tricks no other boss has. Until you beat a Lord, it waits on the first depth you reach at or past its own, so a key that jumps over depth 10 still leads you to the Gatekeeper.
+
+<img src="images/lord-fight.png" alt="The Gatekeeper on depth 10" width="100%">
+
+| Lord | Depth | Tricks |
+|---|---|---|
+| The Gatekeeper | 10 | At 75, 50 and 25 % health three keybearers come out, and while any of them lives the Gatekeeper takes only a fifth of the damage. Every 12 s it takes a toll: the heroes attack at 70 % for 3 s. |
+| The Shadow Weaver | 25 | Every 14 s a web cuts the heroes' hits to 60 % for 5 s. At 66 and 33 % health it fades into four shades and can't be hit. A shade left alive for 10 s heals it by 3 %. |
+| The Deep Tide | 50 | High tide for 8 s: every slime is 50 % faster and the Tide heals. Low tide for 12 s: it takes 30 % more damage. Every 10 s two drowned corals rise, and each one weakens the heroes' hits by 6 %. |
+| The Heart of the Abyss | 100 | Every 9 s a heartbeat drops the heroes to 40 % attack speed for 1.5 s. Each third of its health echoes the other Lords: first the keybearers, then the web, then the tide with its corals. |
+
+A Lord has 1.5 to 2 times the Guardian's health and half as much fight time again. Beat it and the depth is cleared, with a new key as usual. The first win over each Lord also gives:
+
+<img src="images/lord-win.png" alt="The Gatekeeper's card after the first win" width="100%">
+
+- **A trophy**: a Legendary item with a property no other item has. It comes locked, so a full stash never salvages it.
+
+| Trophy | Slot | Property |
+|---|---|---|
+| Gatekeeper's Key | ring | keys from Guardians and Lords come 1 depth deeper |
+| Weaver's Mantle | armor | +1 s run time for every elite killed, up to +20 s a run |
+| Tidal Gauntlets | gloves | +3 % attack speed for every slime on screen, up to +45 % |
+| Diadem of the Abyss | helmet | in a depth: +10 % damage and gold for every modifier of the key |
+
+- **The Lord's boss card**: the Gatekeeper collects a gold toll on every 25th kill, the Shadow Weaver slows every slime, the Deep Tide stuns the whole screen every few seconds, and the Heart of the Abyss finishes off weakened slimes.
+- **A feat** in the new Lords group.
+
+These rewards never count toward Steam achievements. A beaten Lord comes back on its own depth, so you can fight it again.
+
+<img src="images/h-weekly.png" alt="Key of the week" width="100%">
+
+The Keyring has a new second row: the key of the week. Its three modifiers come from the week's number, so every player has the same key from Monday to Sunday. It starts at your best depth minus five (at least depth 1) and gives 25 % more loot on top of its modifiers.
+
+<img src="images/keyring-week.png" alt="The key of the week in the Keyring" width="100%">
+
+- A win takes the key deeper like any other key (1 to 3 depths), but no new key goes into the Keyring.
+- A loss brings it back one depth, but never shallower than where the week started.
+- The first win of the week leaves two Legendary bags and a rune next to the Guardian.
+- The Chronicle keeps the week: its start, best depth, wins and fastest win, and your best rise in one week. Everything stays on your computer, nothing goes online.
+
+Six new feats make up the seventh group, Lords: one for each Lord and two for the key of the week.
+
+<img src="images/feats-lords.png" alt="The Lords feats" width="100%">
+
+<img src="images/h-traits.png" alt="New key modifiers" width="100%">
+
+Four new modifiers join the ten from 1.0. They show up on new keys and rerolls like the others, and the key of the week can have them too.
+
+| Modifier | Effect | Gold |
+|---|---|---|
+| Miserly | 30 % less gold, but every Legendary item drops one tier higher | +0 % |
+| Runaways | Golden Slimes run off sooner and faster, but pay ×3 | +15 % |
+| Twin Guardian | a crowned twin with 40 % of the Guardian's health stands at its side; while the twin lives, the Guardian takes 75 % less damage | +30 % |
+| Mirror | a hit on an elite bounces back: all heroes attack 20 % slower for 1 s | +20 % |
 
 ## New in 1.0: The Depths
 
@@ -40,7 +102,7 @@ The stage's boss becomes the Guardian of the depth. Beat it quickly and your key
 
 - **Faster is deeper.** More than half of the Guardian fight time left: +3 depths. More than a quarter: +2. Otherwise +1.
 - **Keys.** A cleared key turns into the deeper one right away. In plain runs on stages 21–30 the bosses drop new keys half the time.
-- **The Keyring** (key **B**, section 4 "Depths") holds up to 12 keys, 14 with feats. Choose the key for the next run, reroll its modifiers for gold or throw it away.
+- **The Keyring** (key **B**, section 4 "Depths") holds up to 12 keys, 14 with feats, and from 1.1 on also the key of the week. Choose the key for the next run, reroll its modifiers for gold or throw it away.
 - **Item find** grows by 2 % per depth.
 - **Modifiers.** A key carries up to three of them. Each one makes the depth harder and pays more gold, plus half as much item find:
 
@@ -56,6 +118,8 @@ The stage's boss becomes the Guardian of the depth. Beat it quickly and your key
 | Hurry | the Guardian fight clock runs a third faster | +25 % |
 | Healers | every elite is a Vampire | +20 % |
 | Short Night | 20 s less run time | +25 % |
+
+Version 1.1 adds four more: Miserly, Runaways, Twin Guardian and Mirror (see above).
 
 <img src="images/h-depth-loot.png" alt="Depth loot" width="100%">
 
@@ -105,18 +169,18 @@ There are 15 runes in three rows: minor, middle and great. A rune adds a line to
 
 <img src="images/h-feats.png" alt="Feats and the Chronicle" width="100%">
 
-The mod has 60 feats of its own in six groups of ten: Depths, Bosses, Loot, Runes, Bestiary and Stars. They check themselves, and whatever your save has already done counts at once. Feats live only inside the mod and never touch Steam achievements.
+The mod has 66 feats of its own: six groups of ten (Depths, Bosses, Loot, Runes, Bestiary and Stars) and six more in the Lords group from 1.1. They check themselves, and whatever your save has already done counts at once. Feats live only inside the mod and never touch Steam achievements.
 
-Each feat is worth 10, 25 or 50 points, 1430 in all. Points bring titles, more kill gold and extra Keyring slots, and the Chronicle next to the feats keeps your records.
+Each feat is worth 10, 25 or 50 points, 1615 in all. Points bring titles, more kill gold and extra Keyring slots, and the Chronicle next to the feats keeps your records.
 
 <img src="images/feats.png" alt="Feats" width="100%">
 
 Feats are in section 7 of screen **B**. Rewards:
 
-- **Titles**: Seeker (50 points), Pathfinder (200), Treasure Hunter (400), Depth Conqueror (700), Keeper of the Treasury (1000), and Legend of the Treasury for all 60 feats.
+- **Titles**: Seeker (50 points), Pathfinder (200), Treasure Hunter (400), Depth Conqueror (700), Keeper of the Treasury (1000), and Legend of the Treasury for all 66 feats.
 - **+1 % kill gold** for every 10 feats, up to +6 %.
 - **One more Keyring slot** at 300 points and another at 800, up to 14 keys.
-- **A golden frame** for screen B once all 60 feats are done.
+- **A golden frame** for screen B once all 66 feats are done.
 
 The **Chronicle** is the last tab of the feats section (**A** / **D** to get there):
 
@@ -125,7 +189,8 @@ The **Chronicle** is the last tab of the feats section (**A** / **D** to get the
 - the deepest depth cleared, with the time left and the date;
 - the fastest Guardian from depth 10 on;
 - the richest run, and the most kills and crits in one run, each with its stage or depth and the date;
-- totals: runs, depths, Guardians, Abyssal items, runes, runewords, Constellation level and the Bestiary.
+- the key of the week: this week's start, best depth, wins and fastest win, and the best rise in one week;
+- totals: runs, depths, Guardians and Lords, Abyssal items, runes, runewords, Constellation level and the Bestiary.
 
 ## Everything else the mod adds
 
@@ -193,7 +258,7 @@ More loot overall: Legendary items from stage 7, a guaranteed best-rarity bag ev
 
 <img src="images/h-cards.png" alt="Cards" width="100%">
 
-The mod adds 143 new cards with their own paintings: 80 family cards (16 of them Mythic, dropped only by the mod's special monsters), 10 boss cards and more.
+The mod adds 147 new cards with their own paintings: 80 family cards (16 of them Mythic, dropped only by the mod's special monsters), 14 boss cards and more.
 
 Every card, the game's included, now levels up to X: extra copies past 3 stars keep counting. The deck opens from stage 1 and grows to 10 card slots.
 
@@ -251,7 +316,7 @@ Run `Install.cmd` again to update. If the game is installed somewhere Steam does
 - Windows, Steam version of the game. Tested on the current Steam build (Unity 6000.0.46f1).
 - Steam Cloud keeps working: the mod's data lives inside the game's own save. If you play on another computer, install the mod there too, otherwise the game there drops the mod's content.
 - This is a fan mod. It is not made or endorsed by the developers of the game.
-- What comes next: Lords of the Depths, a workshop for your items, slime companions, stages 31–40 and weekly trials. See the [roadmap](ROADMAP.md).
+- What comes next: a workshop for your items, slime companions, stages 31–40 and weekly trials. See the [roadmap](ROADMAP.md).
 
 ## License
 

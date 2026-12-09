@@ -2,26 +2,23 @@
 
 # Treasury: roadmap
 
-What comes after 1.0 "The Depths". Each update has one big theme and a handful of things you will notice in play.
+What comes after 1.1 "Lords of the Depths". Each update has one big theme and a handful of things you will notice in play.
 
 This is a plan, not a promise. Things may move between versions, change shape or be dropped if they do not play well. There are no dates.
 
 | Version | Theme | In short |
 |---|---|---|
-| 1.1 | Lords of the Depths | four unique bosses deep down, a weekly depth, new key modifiers |
+| 1.1 | Lords of the Depths | **released**: four Lords with trophies and boss cards, the key of the week, new key modifiers |
 | 1.2 | The Workshop | loot filter, enchanting, tier fusion, set transmutation |
 | 1.3 | Companions | tame slimes from the Bestiary, collections with lasting bonuses |
 | 1.4 | The Dawn Shore | stages 31–40, ten new bosses, new slimes and events |
 | 1.5 | Trials and Ascension | weekly trials with odd rules, a prestige rank on top of the Constellations |
 
-## 1.1: Lords of the Depths
+## 1.1: Lords of the Depths (released)
 
-The Depths get landmarks, so the climb has goals along the way.
+Out on 10 December 2026: four Lords on depths 10, 25, 50 and 100 with their trophies and boss cards, the key of the week and four new key modifiers. See [New in 1.1](README.md#new-in-11-lords-of-the-depths) on the mod page.
 
-- **Four Depth Lords** wait on depths 10, 25, 50 and 100. Each one is a new boss with two tricks no other boss has, and its own boss card.
-- **Lord trophies.** The first win over each Lord gives a unique item with a power that no other item has.
-- **Weekly depth.** One key for the whole week, the same modifiers every time you use it, and its own records in the Chronicle. It stays on your computer, there are no online tables.
-- **New key modifiers**, for example: Miser (less gold, but items come one tier higher), Fugitives (golden slimes run faster and pay more), Twin Guardians (two Guardians at once), Mirror (elites throw back part of the damage).
+One thing turned out differently from the plan: Mirror does not throw damage back. A hit on an elite slows all heroes for a moment instead.
 
 ## 1.2: The Workshop
 
