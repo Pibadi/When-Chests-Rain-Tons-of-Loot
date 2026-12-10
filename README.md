@@ -8,7 +8,7 @@ Treasury is a big content mod for **When Chests Rain Tons of Loot**. The base ga
 
 It plays like the original game: same slimes, same chests, same warband, just a lot more to chase. It works with the plain game (the Sandbox & Looks DLC is not needed), and all texts are in English and Russian.
 
-<p align="center"><a href="../../releases/latest"><b>Download version 1.1.0</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
+<p align="center"><a href="../../releases/latest"><b>Download version 1.1.1</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
 
 | | Base game | With Treasury |
 |---|---|---|
