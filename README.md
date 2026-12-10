@@ -8,7 +8,7 @@ Treasury is a big content mod for **When Chests Rain Tons of Loot**. The base ga
 
 It plays like the original game: same slimes, same chests, same warband, just a lot more to chase. It works with the plain game (the Sandbox & Looks DLC is not needed), and all texts are in English and Russian.
 
-<p align="center"><a href="../../releases/latest"><b>Download version 1.1.1</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
+<p align="center"><a href="../../releases/latest"><b>Download version 1.2.0</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
 
 | | Base game | With Treasury |
 |---|---|---|
@@ -19,13 +19,52 @@ It plays like the original game: same slimes, same chests, same warband, just a 
 | Card slots | 5 | 10 |
 | Run time cap | 90 s | 240 s |
 | After the last boss | the end | Depths, Lords, Constellations, runes, feats |
+| Working on items | forge, salvage | also enchanting, fusion of tiers, set reforge, loot filter |
 
 ## Contents
 
+- [New in 1.2: The Workshop](#new-in-12-the-workshop): loot filter, enchanting, fusion of tiers, set reforge, marks on the stash
 - [New in 1.1: Lords of the Depths](#new-in-11-lords-of-the-depths): four Lords with trophies and cards, the key of the week, new key modifiers
 - [New in 1.0: The Depths](#new-in-10-the-depths): the Depths, depth loot, Constellations, runes, feats and the Chronicle
 - [Everything else the mod adds](#everything-else-the-mod-adds): stages 21–30, elites and events, the Bestiary, gear, cards, the skill tree
 - [Keys](#keys) · [Installation](#installation) · [Removal](#removal) · [Good to know](#good-to-know) · [License](#license)
+
+## New in 1.2: The Workshop
+
+Version 1.2 is about the loot you already have. The Workshop sorts out bag junk on its own, rerolls a line you don't like, joins spare tiered items into a better one and turns a set piece into the one you are missing.
+
+<img src="images/h-workshop.png" alt="The Workshop" width="100%">
+
+The Workshop is section 8 of screen **B**. **Q** / **E** switch between its four parts.
+
+<img src="images/loot-filter.png" alt="The loot filter" width="100%">
+
+**Loot filter.** Choose a rarity, and every item from a bag below it turns into ore as soon as it drops: Common, Common and Rare, or everything below Legendary. You get the same ore and Slime Cores as when you salvage by hand.
+
+- Legendary, locked and worn items always stay, and so does anything better than what your heroes wear.
+- Items with sockets stay too, unless you switch that off.
+- Items you buy in the shop are never touched.
+- "Salvage the stash now" clears the stash by the same rules (press **Enter** twice).
+
+<img src="images/workshop.png" alt="Enchanting a bow" width="100%">
+
+**Enchanting.** Pick a line of an item and pay gold and ore. You get two new lines to choose from, taken from the kinds the game itself rolls for that item and with its numbers for that rarity. Take one of them or keep the old line.
+
+- Only one line of an item can be enchanted. After the first enchant, that line is the one you keep rerolling.
+- The built-in property of armor, helmets, rings, gloves and belts stays as it is.
+- Each enchant of the same item costs more than the last.
+
+<img src="images/workshop-fusion.png" alt="Fusion of tiers" width="100%">
+
+**Fusion.** Three items of one tier make one item of the next: Mythic, Ancient, Celestial, Astral, up to Primordial. You choose the item that goes up a tier, and it keeps its lines, runes, set and seal. The two weakest free items of that tier (not worn, not locked) go into the fusion. Their runes come back to the rune pouch; they give no ore. The Abyssal tier still comes only from the Guardians.
+
+**Set reforge.** A set piece becomes another piece of the same set: armor, helmet, ring, gloves or belt. Its tier, seal, runes and lines stay; only the kind and its built-in property change. It costs 30 ore plus 10 for each tier. Take the piece off before you reforge it.
+
+**Marks on the stash.** Items with a tier get a small diamond of the tier's colour in the corner of their cell, and items with sockets get a dot for each socket (a light dot holds a rune). The game's own "better" arrow stays visible. The marks can be switched off in the loot filter part.
+
+<img src="images/stash-marks.png" alt="Marks on the stash" width="100%">
+
+Six new feats come with the Workshop, in a group of their own: Enchanter, Spellbinder, Three in One, Primordial Forge, New Shape and Clean Stash.
 
 ## New in 1.1: Lords of the Depths
 
@@ -169,18 +208,18 @@ There are 15 runes in three rows: minor, middle and great. A rune adds a line to
 
 <img src="images/h-feats.png" alt="Feats and the Chronicle" width="100%">
 
-The mod has 66 feats of its own: six groups of ten (Depths, Bosses, Loot, Runes, Bestiary and Stars) and six more in the Lords group from 1.1. They check themselves, and whatever your save has already done counts at once. Feats live only inside the mod and never touch Steam achievements.
+The mod has 72 feats of its own: six groups of ten (Depths, Bosses, Loot, Runes, Bestiary and Stars), six in the Lords group from 1.1 and six in the Workshop group from 1.2. They check themselves, and whatever your save has already done counts at once. Feats live only inside the mod and never touch Steam achievements.
 
-Each feat is worth 10, 25 or 50 points, 1615 in all. Points bring titles, more kill gold and extra Keyring slots, and the Chronicle next to the feats keeps your records.
+Each feat is worth 10, 25 or 50 points, 1745 in all. Points bring titles, more kill gold and extra Keyring slots, and the Chronicle next to the feats keeps your records.
 
 <img src="images/feats.png" alt="Feats" width="100%">
 
 Feats are in section 7 of screen **B**. Rewards:
 
-- **Titles**: Seeker (50 points), Pathfinder (200), Treasure Hunter (400), Depth Conqueror (700), Keeper of the Treasury (1000), and Legend of the Treasury for all 66 feats.
-- **+1 % kill gold** for every 10 feats, up to +6 %.
+- **Titles**: Seeker (50 points), Pathfinder (200), Treasure Hunter (400), Depth Conqueror (700), Keeper of the Treasury (1000), and Legend of the Treasury for all 72 feats.
+- **+1 % kill gold** for every 10 feats, up to +7 %.
 - **One more Keyring slot** at 300 points and another at 800, up to 14 keys.
-- **A golden frame** for screen B once all 66 feats are done.
+- **A golden frame** for screen B once all 72 feats are done.
 
 The **Chronicle** is the last tab of the feats section (**A** / **D** to get there):
 
@@ -233,7 +272,7 @@ Twenty-five new slime kinds have their own habits. The Sapphire slime runs off t
 
 Press **B** in a run or in the camp to open the Bestiary. It lists every kind, named monster and affix you have met, with counters, and the mod's monsters, bosses and events also get pages in the game's own Adventure Book.
 
-The same screen holds the Keyring, the Constellations, the Rune Altar, the feats with the Chronicle and the mod's settings, so everything new is one key away.
+The same screen holds the Keyring, the Constellations, the Rune Altar, the feats with the Chronicle, the Workshop and the mod's settings, so everything new is one key away.
 
 <img src="images/bestiary.png" alt="Bestiary" width="100%">
 
@@ -278,19 +317,20 @@ The installer backs up your save, and the mod copies it again the first time a n
 
 Before you uninstall, the mod gives back the gold, Slime Cores and Oridecon you spent on its content and removes its data from the save. The mod's content does not unlock achievements; the only exceptions are the three "first step" ones (first skill, first card, first item).
 
-- **Settings in the game** (key **B**, section 8 "Settings"): elite chance, new kinds, events, loot rates and node prices in a new game.
+- **Settings in the game** (key **B**, section 9 "Settings"): elite chance, new kinds, events, loot rates and node prices in a new game.
 - **Sandbox & Looks DLC owners** get a mod panel in the sandbox menu: call an elite or a named monster, start an event, drop bags, try on a set. The mod never touches the DLC check.
 
 ## Keys
 
 | Key | What it does |
 |---|---|
-| **B** | opens the mod's screen, in a run and in the camp. Sections: 1 Kinds, 2 Named, 3 Affixes, 4 Depths (the Keyring), 5 Constellations, 6 Runes (the altar), 7 Feats (and the Chronicle), 8 Settings |
-| **1–8**, **Tab** | switch sections |
-| **W A S D** or arrows | move the selection. Feats: **A** / **D** switch the group, the last one is the Chronicle |
-| **Enter** | Keyring: choose or clear a key. Constellations: spend a point (**Shift+Enter**: ten). Altar: put the rune in |
+| **B** | opens the mod's screen, in a run and in the camp. Sections: 1 Kinds, 2 Named, 3 Affixes, 4 Depths (the Keyring), 5 Constellations, 6 Runes (the altar), 7 Feats (and the Chronicle), 8 Workshop, 9 Settings |
+| **1–9**, **Tab** | switch sections |
+| **Q** / **E** | Workshop: switch between the loot filter, enchanting, fusion and reforge |
+| **W A S D** or arrows | move the selection. Feats: **A** / **D** switch the group, the last one is the Chronicle. Workshop: **A** / **D** choose the line, the new line or the piece to reforge into |
+| **Enter** | Keyring: choose or clear a key. Constellations: spend a point (**Shift+Enter**: ten). Altar: put the rune in. Workshop: enchant, take a new line, fuse or reforge |
 | **R** | Keyring: reroll a key's modifiers. Constellations: press twice to take all points back |
-| **X** | Keyring: throw a key away. Altar: take the last rune out |
+| **X** | Keyring: throw a key away. Altar: take the last rune out. Workshop: keep the old line |
 | **C** | Altar: join three of the same rune into the next one |
 | **P** | Altar: punch one more socket |
 | **B** / **Esc** | close |
@@ -306,7 +346,7 @@ Run `Install.cmd` again to update. If the game is installed somewhere Steam does
 ## Removal
 
 1. Open `<game folder>\BepInEx\config\local.chestsrain.mods.cfg` and set `PrepareForRemoval = true`.
-2. Start the game, wait for the main menu and quit. The mod refunds what you spent on its content, including the gold for key rerolls, Constellation resets and the rune altar, and clears its data from the save.
+2. Start the game, wait for the main menu and quit. The mod refunds what you spent on its content, including the gold for key rerolls, Constellation resets, the rune altar, fusion and set reforge, and clears its data from the save. Enchanted lines are ordinary lines of the game and stay on your items, so the price of enchanting does not come back.
 3. Run `Uninstall.cmd`. It backs up your save again and removes everything `Install.cmd` added.
 
 `Uninstall.cmd -Force` removes the mod without the refund. `Uninstall.cmd -RestoreSave` also puts back the save from the moment of installation (all progress since then is lost).

@@ -2,14 +2,14 @@
 
 # Treasury: roadmap
 
-What comes after 1.1 "Lords of the Depths". Each update has one big theme and a handful of things you will notice in play.
+What comes after 1.2 "The Workshop". Each update has one big theme and a handful of things you will notice in play.
 
 This is a plan, not a promise. Things may move between versions, change shape or be dropped if they do not play well. There are no dates.
 
 | Version | Theme | In short |
 |---|---|---|
 | 1.1 | Lords of the Depths | **released**: four Lords with trophies and boss cards, the key of the week, new key modifiers |
-| 1.2 | The Workshop | loot filter, enchanting, tier fusion, set transmutation |
+| 1.2 | The Workshop | **released**: loot filter, enchanting, tier fusion, set reforge, marks on the stash |
 | 1.3 | Companions | tame slimes from the Bestiary, collections with lasting bonuses |
 | 1.4 | The Dawn Shore | stages 31–40, ten new bosses, new slimes and events |
 | 1.5 | Trials and Ascension | weekly trials with odd rules, a prestige rank on top of the Constellations |
@@ -20,14 +20,11 @@ Out on 10 December 2026: four Lords on depths 10, 25, 50 and 100 with their trop
 
 One thing turned out differently from the plan: Mirror does not throw damage back. A hit on an elite slows all heroes for a moment instead.
 
-## 1.2: The Workshop
+## 1.2: The Workshop (released)
 
-A place to work on the items you already have, instead of only hoping for a better drop.
+Out on 11 December 2026: a loot filter, enchanting, tier fusion, set reforge and marks for tiers and sockets on the stash, all in section 8 of screen B. See [New in 1.2](README.md#new-in-12-the-workshop) on the mod page.
 
-- **Loot filter.** Salvage everything below a rarity you choose, and highlight items with a tier or with sockets.
-- **Enchanting.** Reroll one bonus line of an item for Oridecon and gold. The other lines stay as they are.
-- **Tier fusion.** Three items of the same tier become one item of the next tier (up to Primordial; Abyssal still only comes from the Guardians).
-- **Set transmutation.** Turn a set piece into another piece of the same set for Oridecon.
+Two things turned out differently from the plan. An enchant gives two new lines to choose from, and the old line may stay. Only one line of an item can be enchanted, so an item cannot be rebuilt line by line.
 
 ## 1.3: Companions
 
