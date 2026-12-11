@@ -2,7 +2,7 @@
 
 # Treasury: roadmap
 
-What comes after 1.2 "The Workshop". Each update has one big theme and a handful of things you will notice in play.
+What comes after 1.3 "Companions". Each update has one big theme and a handful of things you will notice in play.
 
 This is a plan, not a promise. Things may move between versions, change shape or be dropped if they do not play well. There are no dates.
 
@@ -10,7 +10,7 @@ This is a plan, not a promise. Things may move between versions, change shape or
 |---|---|---|
 | 1.1 | Lords of the Depths | **released**: four Lords with trophies and boss cards, the key of the week, new key modifiers |
 | 1.2 | The Workshop | **released**: loot filter, enchanting, tier fusion, set reforge, marks on the stash |
-| 1.3 | Companions | tame slimes from the Bestiary, collections with lasting bonuses |
+| 1.3 | Companions | **released**: tame slimes from the Bestiary, collections with lasting bonuses, all nine slots on the hero cards |
 | 1.4 | The Dawn Shore | stages 31–40, ten new bosses, new slimes and events |
 | 1.5 | Trials and Ascension | weekly trials with odd rules, a prestige rank on top of the Constellations |
 
@@ -26,14 +26,11 @@ Out on 11 December 2026: a loot filter, enchanting, tier fusion, set reforge and
 
 Two things turned out differently from the plan. An enchant gives two new lines to choose from, and the old line may stay. Only one line of an item can be enchanted, so an item cannot be rebuilt line by line.
 
-## 1.3: Companions
+## 1.3: Companions (released)
 
-The Bestiary turns into something you can use, not only read.
+Out on 11 December 2026: 25 companions tamed from the Bestiary with levels 1-10, ten collections with lasting bonuses and a new section 9 of screen B. Players asked for one more thing, and it came along: the hero cards of the warband screen show all nine gear slots. See [New in 1.3](README.md#new-in-13-companions) on the mod page.
 
-- **Tame slimes.** After enough kills of one kind, that kind can join you as a companion. One companion at a time follows the warband and helps in its own way: the Nugget knocks out coins, the Sapphire slime sniffs out gold, others slow or weaken the enemies around them.
-- **25 companions**, one for each new slime kind. They level up with the kills you make while they are with you.
-- **Collections.** Groups of Bestiary entries (every named monster of a region, every affix, every Echo boss) give a lasting bonus once complete.
-- New Bestiary pages for companions and collections.
+One thing turned out differently from the plan: the named monsters are not tied to a region, so their collections go by count instead (20, 40 and all 60 met).
 
 ## 1.4: The Dawn Shore
 

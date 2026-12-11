@@ -8,7 +8,7 @@ Treasury is a big content mod for **When Chests Rain Tons of Loot**. The base ga
 
 It plays like the original game: same slimes, same chests, same warband, just a lot more to chase. It works with the plain game (the Sandbox & Looks DLC is not needed), and all texts are in English and Russian.
 
-<p align="center"><a href="../../releases/latest"><b>Download version 1.2.0</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
+<p align="center"><a href="../../releases/latest"><b>Download version 1.3.0</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
 
 | | Base game | With Treasury |
 |---|---|---|
@@ -20,14 +20,65 @@ It plays like the original game: same slimes, same chests, same warband, just a 
 | Run time cap | 90 s | 240 s |
 | After the last boss | the end | Depths, Lords, Constellations, runes, feats |
 | Working on items | forge, salvage | also enchanting, fusion of tiers, set reforge, loot filter |
+| Companions | none | 25 tamed slime kinds with levels, 10 collections |
 
 ## Contents
 
+- [New in 1.3: Companions](#new-in-13-companions): tame slimes, companion levels, collections with lasting bonuses, all nine slots on the hero cards
 - [New in 1.2: The Workshop](#new-in-12-the-workshop): loot filter, enchanting, fusion of tiers, set reforge, marks on the stash
 - [New in 1.1: Lords of the Depths](#new-in-11-lords-of-the-depths): four Lords with trophies and cards, the key of the week, new key modifiers
 - [New in 1.0: The Depths](#new-in-10-the-depths): the Depths, depth loot, Constellations, runes, feats and the Chronicle
 - [Everything else the mod adds](#everything-else-the-mod-adds): stages 21–30, elites and events, the Bestiary, gear, cards, the skill tree
 - [Keys](#keys) · [Installation](#installation) · [Removal](#removal) · [Good to know](#good-to-know) · [License](#license)
+
+## New in 1.3: Companions
+
+Version 1.3 turns the Bestiary into something you use, not only read. The slime kinds you have hunted can come along as companions, sets of Bestiary entries give lasting bonuses, and the hero cards show every gear slot.
+
+<img src="images/h-companions.png" alt="Companions" width="100%">
+
+Companions are section 9 of screen **B** (Settings moved to section 10, key **0**). **Q** / **E** switch between companions and collections.
+
+<img src="images/companions.png" alt="The Companions section" width="100%">
+
+**Taming.** Beat 60 slimes of one kind and that kind is tamed. Rare kinds need fewer: Sapphire Slime 10, Loot Goblin 24, Chest Slime and Fat Cat 30, Star Slime 36. Kills from before 1.3 count too, so an old save starts with a few companions at once.
+
+**One companion at a time.** Choose it in the camp with **Enter**; it stays the same until the run is over. It hops after the captain and helps the way its kind does:
+
+- **stats**: kill gold (Sapphire Slime), damage (Slime Prince), ore (Obsidian Slime), Pickpocket coins (Pickpocket Slime), rarity luck (Pearl Keeper), crit chance (Cinder Slime), ult charge (Mossling), card chance (Mirror Slime), damage to elites (Shade), attack speed (Blinker), crit damage (Slime Cleric), damage to bosses (Ironclad) and to kings (Granite Slime), chest bonus (Fat Cat), item bag chance (Star Slime), run time (Echo Slime);
+- **on a kill**: a spray of coins (Nugget), an item bag (Loot Goblin), a coin jackpot every so many kills (Chest Slime);
+- **in a circle around it**: slimes move slower (Frostling), freeze for a moment (Sandling), take more damage (Leech Slime), are struck by thunder (Storm Puffer) or drop extra coins (Reef Queen), and the Brood Mother adds damage for each slime inside. Bosses are never frozen or struck.
+
+<img src="images/companion-field.png" alt="A Storm Puffer follows the warband" width="100%">
+
+**Levels.** A companion gains experience from the kills made while it is out (elites and bosses give more) and grows up to level 10. Each level adds one more share of its help, so at level 10 most companions give ten times as much as at level 1 (the Chest Slime pays its jackpot more often instead). It keeps its level when you swap it for another.
+
+<img src="images/h-collections.png" alt="Collections" width="100%">
+
+**Collections.** Ten sets of the Bestiary. Each one gives its bonus for good once it is complete:
+
+| Collection | Goal | Bonus |
+|---|---|---|
+| The Whole Valley | meet all 25 kinds | +5 % kill gold |
+| Huntsman | kill every kind 100 times | +5 % damage |
+| Twenty Names | meet 20 named monsters | +3 % item bag chance |
+| Forty Names | meet 40 named monsters | +3 % rarity luck |
+| Every Name | meet all 60 named monsters | +5 % crit damage |
+| Affix Scholar | meet all 15 elite affixes | +5 % damage to elites |
+| Echoes | beat the bosses of stages 21–30 | +5 % damage to bosses |
+| The Lords | beat the four Lords of the Depths | +2 s run time |
+| Tamer | tame 5 kinds | +3 % ult charge |
+| The Pack | tame all 25 kinds | +5 % kill gold |
+
+<img src="images/collections.png" alt="Collections" width="100%">
+
+<img src="images/h-herocards.png" alt="All slots on hero cards" width="100%">
+
+**All slots on the hero cards.** Players asked for it: on the warband screen every hero card now shows all nine gear slots in two rows, not only the game's three. Hover and click work as in the game, and a locked slot shows its lock. With four heroes or more the cards are too small, so they keep the game's look. "All slots on hero cards" in the settings brings the three slots back.
+
+<img src="images/hero-cards.png" alt="Nine slots on every hero card" width="100%">
+
+Six new feats come with the companions, in a group of their own: First Friend, Ten Tails, The Whole Pack, Loyal Friend, Inseparable and Curator.
 
 ## New in 1.2: The Workshop
 
@@ -208,18 +259,18 @@ There are 15 runes in three rows: minor, middle and great. A rune adds a line to
 
 <img src="images/h-feats.png" alt="Feats and the Chronicle" width="100%">
 
-The mod has 72 feats of its own: six groups of ten (Depths, Bosses, Loot, Runes, Bestiary and Stars), six in the Lords group from 1.1 and six in the Workshop group from 1.2. They check themselves, and whatever your save has already done counts at once. Feats live only inside the mod and never touch Steam achievements.
+The mod has 78 feats of its own: six groups of ten (Depths, Bosses, Loot, Runes, Bestiary and Stars), six in the Lords group from 1.1, six in the Workshop group from 1.2 and six in the Companions group from 1.3. They check themselves, and whatever your save has already done counts at once. Feats live only inside the mod and never touch Steam achievements.
 
-Each feat is worth 10, 25 or 50 points, 1745 in all. Points bring titles, more kill gold and extra Keyring slots, and the Chronicle next to the feats keeps your records.
+Each feat is worth 10, 25 or 50 points, 1890 in all. Points bring titles, more kill gold and extra Keyring slots, and the Chronicle next to the feats keeps your records.
 
 <img src="images/feats.png" alt="Feats" width="100%">
 
 Feats are in section 7 of screen **B**. Rewards:
 
-- **Titles**: Seeker (50 points), Pathfinder (200), Treasure Hunter (400), Depth Conqueror (700), Keeper of the Treasury (1000), and Legend of the Treasury for all 72 feats.
+- **Titles**: Seeker (50 points), Pathfinder (200), Treasure Hunter (400), Depth Conqueror (700), Keeper of the Treasury (1000), and Legend of the Treasury for all 78 feats.
 - **+1 % kill gold** for every 10 feats, up to +7 %.
 - **One more Keyring slot** at 300 points and another at 800, up to 14 keys.
-- **A golden frame** for screen B once all 72 feats are done.
+- **A golden frame** for screen B once all 78 feats are done.
 
 The **Chronicle** is the last tab of the feats section (**A** / **D** to get there):
 
@@ -272,7 +323,7 @@ Twenty-five new slime kinds have their own habits. The Sapphire slime runs off t
 
 Press **B** in a run or in the camp to open the Bestiary. It lists every kind, named monster and affix you have met, with counters, and the mod's monsters, bosses and events also get pages in the game's own Adventure Book.
 
-The same screen holds the Keyring, the Constellations, the Rune Altar, the feats with the Chronicle, the Workshop and the mod's settings, so everything new is one key away.
+The same screen holds the Keyring, the Constellations, the Rune Altar, the feats with the Chronicle, the Workshop, the companions and the mod's settings, so everything new is one key away.
 
 <img src="images/bestiary.png" alt="Bestiary" width="100%">
 
@@ -317,18 +368,18 @@ The installer backs up your save, and the mod copies it again the first time a n
 
 Before you uninstall, the mod gives back the gold, Slime Cores and Oridecon you spent on its content and removes its data from the save. The mod's content does not unlock achievements; the only exceptions are the three "first step" ones (first skill, first card, first item).
 
-- **Settings in the game** (key **B**, section 9 "Settings"): elite chance, new kinds, events, loot rates and node prices in a new game.
+- **Settings in the game** (key **B**, section 10 "Settings", key **0**): elite chance, new kinds, events, loot rates and node prices in a new game.
 - **Sandbox & Looks DLC owners** get a mod panel in the sandbox menu: call an elite or a named monster, start an event, drop bags, try on a set. The mod never touches the DLC check.
 
 ## Keys
 
 | Key | What it does |
 |---|---|
-| **B** | opens the mod's screen, in a run and in the camp. Sections: 1 Kinds, 2 Named, 3 Affixes, 4 Depths (the Keyring), 5 Constellations, 6 Runes (the altar), 7 Feats (and the Chronicle), 8 Workshop, 9 Settings |
-| **1–9**, **Tab** | switch sections |
-| **Q** / **E** | Workshop: switch between the loot filter, enchanting, fusion and reforge |
+| **B** | opens the mod's screen, in a run and in the camp. Sections: 1 Kinds, 2 Named, 3 Affixes, 4 Depths (the Keyring), 5 Constellations, 6 Runes (the altar), 7 Feats (and the Chronicle), 8 Workshop, 9 Companions, 10 Settings |
+| **1–9**, **0**, **Tab** | switch sections |
+| **Q** / **E** | Workshop: switch between the loot filter, enchanting, fusion and reforge. Companions: switch between companions and collections |
 | **W A S D** or arrows | move the selection. Feats: **A** / **D** switch the group, the last one is the Chronicle. Workshop: **A** / **D** choose the line, the new line or the piece to reforge into |
-| **Enter** | Keyring: choose or clear a key. Constellations: spend a point (**Shift+Enter**: ten). Altar: put the rune in. Workshop: enchant, take a new line, fuse or reforge |
+| **Enter** | Keyring: choose or clear a key. Constellations: spend a point (**Shift+Enter**: ten). Altar: put the rune in. Workshop: enchant, take a new line, fuse or reforge. Companions: take the companion along or leave it home |
 | **R** | Keyring: reroll a key's modifiers. Constellations: press twice to take all points back |
 | **X** | Keyring: throw a key away. Altar: take the last rune out. Workshop: keep the old line |
 | **C** | Altar: join three of the same rune into the next one |
@@ -356,7 +407,7 @@ Run `Install.cmd` again to update. If the game is installed somewhere Steam does
 - Windows, Steam version of the game. Tested on the current Steam build (Unity 6000.0.46f1).
 - Steam Cloud keeps working: the mod's data lives inside the game's own save. If you play on another computer, install the mod there too, otherwise the game there drops the mod's content.
 - This is a fan mod. It is not made or endorsed by the developers of the game.
-- What comes next: a workshop for your items, slime companions, stages 31–40 and weekly trials. See the [roadmap](ROADMAP.md).
+- What comes next: stages 31–40 with new bosses, then weekly trials and Ascension. See the [roadmap](ROADMAP.md).
 
 ## License
 
