@@ -8,7 +8,7 @@ Treasury is a big content mod for **When Chests Rain Tons of Loot**. The base ga
 
 It plays like the original game: same slimes, same chests, same warband, just a lot more to chase. It works with the plain game (the Sandbox & Looks DLC is not needed), and all texts are in English and Russian.
 
-<p align="center"><a href="../../releases/latest"><b>Download version 1.4.0</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
+<p align="center"><a href="../../releases/latest"><b>Download version 1.4.1</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
 
 | | Base game | With Treasury |
 |---|---|---|
@@ -26,7 +26,7 @@ It plays like the original game: same slimes, same chests, same warband, just a 
 
 ## Contents
 
-- [New in 1.4: The Dawn Shore](#new-in-14-the-dawn-shore): stages 31–40 with ten dawn bosses, dawn slimes and events, the Dawn region of the tree, stash tabs, chest levels past Diamond, a check of every card
+- [New in 1.4: The Dawn Shore](#new-in-14-the-dawn-shore): stages 31–40 with ten dawn bosses, dawn slimes with their own cards (1.4.1) and events, the Dawn region of the tree, stash tabs, chest levels past Diamond, a check of every card
 - [New in 1.3: Companions](#new-in-13-companions): tame slimes, companion levels, collections with lasting bonuses, all nine slots on the hero cards
 - [New in 1.2: The Workshop](#new-in-12-the-workshop): loot filter, enchanting, fusion of tiers, set reforge, marks on the stash
 - [New in 1.1: Lords of the Depths](#new-in-11-lords-of-the-depths): four Lords with trophies and cards, the key of the week, new key modifiers
@@ -73,6 +73,10 @@ Four kinds of slime come only on stages 31–40:
 They have their Bestiary pages and can be tamed like the other kinds (60 kills). Their companions give coins at the start of a run, a second hit on small slimes, attack speed after a kill and a short stun. Tame all four and the new **Dawn** collection gives +3 % attack speed.
 
 <img src="images/dawn-kinds.png" alt="The four dawn kinds" width="100%">
+
+**New in 1.4.1: dawn cards.** Each of the four slimes has ten cards of its own, 40 in all with their own paintings: 3 common, 2 uncommon, 2 rare, 1 Legendary and 2 Mythic. A card works on its own slime, and some reach further: the Sun Slime's Eclipse stuns everything on screen, and the Dewdrop's Rainbow Drop charges your ultimates. They never come from the game's usual card drops, only from their slime (more often from an elite of the kind), and a Dewdrop flock counts as one slime. In the album they sit with the blue cards, since for the game all four are blue slimes.
+
+<img src="images/dawn-cards.png" alt="Cards of the dawn slimes" width="100%">
 
 Every dawn run plans one of three dawn events:
 
@@ -436,7 +440,7 @@ More loot overall: Legendary items from stage 7, a guaranteed best-rarity bag ev
 
 <img src="images/h-cards.png" alt="Cards" width="100%">
 
-The mod adds 157 new cards with their own paintings: 80 family cards (16 of them Mythic, dropped only by the mod's special monsters), 24 boss cards and more.
+The mod adds 197 new cards with their own paintings: 120 family cards (40 of them for the four dawn slimes; 24 Mythic ones drop only from the mod's special monsters), 24 boss cards and more.
 
 Every card, the game's included, now levels up to X: extra copies past 3 stars keep counting. The deck opens from stage 1 and grows to 10 card slots.
 

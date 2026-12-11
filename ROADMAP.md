@@ -11,7 +11,7 @@ This is a plan, not a promise. Things may move between versions, change shape or
 | 1.1 | Lords of the Depths | **released**: four Lords with trophies and boss cards, the key of the week, new key modifiers |
 | 1.2 | The Workshop | **released**: loot filter, enchanting, tier fusion, set reforge, marks on the stash |
 | 1.3 | Companions | **released**: tame slimes from the Bestiary, collections with lasting bonuses, all nine slots on the hero cards |
-| 1.4 | The Dawn Shore | **released**: stages 31–40 with ten bosses and their cards, dawn slimes and events, stash tabs, ten chest levels past Diamond |
+| 1.4 | The Dawn Shore | **released**: stages 31–40 with ten bosses and their cards, dawn slimes with 40 cards (1.4.1) and events, stash tabs, ten chest levels past Diamond |
 | 1.5 | Professions | ten professions after the top rank of the hero lines, each with three grades |
 | 1.6 | Trials and Ascension | weekly trials with odd rules, a prestige rank on top of the Constellations |
 
@@ -37,7 +37,7 @@ One thing turned out differently from the plan: the named monsters are not tied 
 
 Out on 11 December 2026: stages 31–40 at sunrise with ten bosses, their tricks and boss cards, four dawn slime kinds with their companions and a collection, three dawn events and the Dawn region of the skill tree. The Depths run on the new stages too, with the dawn bosses as Guardians. Players asked for more, and it came along: stash tabs (up to 520 places), ten chest levels past Diamond and a check of every card of the mod. See [New in 1.4](README.md#new-in-14-the-dawn-shore) on the mod page.
 
-One thing turned out differently from the plan: the dawn kinds have no family cards of their own yet.
+The dawn kinds came without family cards of their own; they followed in 1.4.1: ten cards for each of the four slimes, 40 in all with their own paintings, dropped only by their slime.
 
 ## 1.5: Professions
 
