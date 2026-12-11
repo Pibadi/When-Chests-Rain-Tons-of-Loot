@@ -4,15 +4,15 @@
 
 # Treasury
 
-Treasury is a big content mod for **When Chests Rain Tons of Loot**. The base game ends at stage 20. The mod adds ten more stages with their own bosses, and after them the Depths: an endless climb with keys, Guardians and loot that keeps getting better.
+Treasury is a big content mod for **When Chests Rain Tons of Loot**. The base game ends at stage 20. The mod adds twenty more stages with their own bosses, and after them the Depths: an endless climb with keys, Guardians and loot that keeps getting better.
 
 It plays like the original game: same slimes, same chests, same warband, just a lot more to chase. It works with the plain game (the Sandbox & Looks DLC is not needed), and all texts are in English and Russian.
 
-<p align="center"><a href="../../releases/latest"><b>Download version 1.3.0</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
+<p align="center"><a href="../../releases/latest"><b>Download version 1.4.0</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
 
 | | Base game | With Treasury |
 |---|---|---|
-| Stages | 20 | 30, then the endless Depths |
+| Stages | 20 | 40, then the endless Depths |
 | Gear slots per hero | 3 | 9 |
 | Tiers above Legendary | none | 6 |
 | Forge | up to +10 | up to +100 |
@@ -20,10 +20,13 @@ It plays like the original game: same slimes, same chests, same warband, just a 
 | Run time cap | 90 s | 240 s |
 | After the last boss | the end | Depths, Lords, Constellations, runes, feats |
 | Working on items | forge, salvage | also enchanting, fusion of tiers, set reforge, loot filter |
-| Companions | none | 25 tamed slime kinds with levels, 10 collections |
+| Companions | none | 29 tamed slime kinds with levels, 11 collections |
+| Stash | 40 items (80 with the tree) | up to 520 places in 8 tabs (560 with the tree) |
+| Chest | up to Diamond, ×2 gold | ten more levels past Diamond, up to ×4 |
 
 ## Contents
 
+- [New in 1.4: The Dawn Shore](#new-in-14-the-dawn-shore): stages 31–40 with ten dawn bosses, dawn slimes and events, the Dawn region of the tree, stash tabs, chest levels past Diamond, a check of every card
 - [New in 1.3: Companions](#new-in-13-companions): tame slimes, companion levels, collections with lasting bonuses, all nine slots on the hero cards
 - [New in 1.2: The Workshop](#new-in-12-the-workshop): loot filter, enchanting, fusion of tiers, set reforge, marks on the stash
 - [New in 1.1: Lords of the Depths](#new-in-11-lords-of-the-depths): four Lords with trophies and cards, the key of the week, new key modifiers
@@ -31,8 +34,93 @@ It plays like the original game: same slimes, same chests, same warband, just a 
 - [Everything else the mod adds](#everything-else-the-mod-adds): stages 21–30, elites and events, the Bestiary, gear, cards, the skill tree
 - [Keys](#keys) · [Installation](#installation) · [Removal](#removal) · [Good to know](#good-to-know) · [License](#license)
 
-## New in 1.3: Companions
+## New in 1.4: The Dawn Shore
 
+Version 1.4 opens ten more stages after the Echoes, now at sunrise, and gives the stash and the chest room to grow. Every card of the mod has also been checked, and twenty of them now work as they should.
+
+<img src="images/h-dawn.png" alt="The Dawn Shore" width="100%">
+
+After the boss of stage 30 the world map opens the **Dawn Shore**: the ten maps of the Echoes at sunrise, stages 31–40. Each one ends with a dawn boss that has a trick of its own. The first win over a dawn boss gives its boss card for sure (a repeat gives it 20 % of the time), and all ten boss cards have their own paintings.
+
+<img src="images/dawn-boss.png" alt="A dawn boss fight" width="100%">
+
+| Stage | Boss | What it does |
+|---|---|---|
+| 31 | Dawn Herald | every 10 s its horn makes the slimes 50 % faster for 3 s; calls dawn slimes at half and quarter health |
+| 32 | The Mirage | every 12 s three mirages; while one is left, the boss takes half damage. A hit breaks a mirage |
+| 33 | Tide Mistress | every 15 s a tide heals the slimes by 8 % and slows the heroes' attacks for 3 s |
+| 34 | Ash Phoenix | at 30 % health turns into an egg for 6 s: it takes a fifth of the damage, and the slimes get 30 % tougher |
+| 35 | Sky Serpent | every 9 s hides in the clouds for 2 s; back out, it slows the attacks of the nearest hero line |
+| 36 | Dew Spirit | every 10 s a dew shield: slimes take half damage for 4 s |
+| 37 | Frost Dawn | every 13 s frost on the fastest hero line: its attacks are 80 % slower for 2 s |
+| 38 | Mist Weaver | every 14 s a fog: heroes hit slimes 40 % weaker for 5 s, but every kill in it pays double |
+| 39 | The Prismatic | changes colour every 8 s; the hero line of that colour hits it ×1.6, the others ×0.6 |
+| 40 | Lord of Dawn | three phases with the tricks of stages 31–39 |
+
+The Depths run on the new stages too, with the dawn bosses as Guardians. The skill tree gets the **Dawn** region: 12 nodes after Warden's Bane for damage, gold and time on the dawn stages, shorter boss tricks, cheaper chest levels and stash tabs.
+
+<img src="images/map-dawn.png" alt="A dawn stage on the world map" width="100%">
+
+<img src="images/h-dawnkinds.png" alt="Dawn slimes and events" width="100%">
+
+Four kinds of slime come only on stages 31–40:
+
+- **Dawn Slime**: pays double gold in the first 60 seconds of a run.
+- **Dewdrop**: comes in a flock of six, tiny and quick.
+- **Sun Slime**: bursts in a flash of sunlight, and heroes nearby attack 15 % faster for 3 s.
+- **Mistling**: a quarter of hits pass right through it.
+
+They have their Bestiary pages and can be tamed like the other kinds (60 kills). Their companions give coins at the start of a run, a second hit on small slimes, attack speed after a kill and a short stun. Tame all four and the new **Dawn** collection gives +3 % attack speed.
+
+<img src="images/dawn-kinds.png" alt="The four dawn kinds" width="100%">
+
+Every dawn run plans one of three dawn events:
+
+- **Golden Hour**: for 20 seconds all kill gold ×1.5, and the coins on the ground fly to the chest by themselves.
+- **Migrating Flock**: a flock of Dewdrops crosses the field, and every fifth one carries an item bag.
+- **Morning Mist**: a light fog, and every tenth kill in it drops an item bag.
+
+<img src="images/h-stash.png" alt="Stash tabs" width="100%">
+
+The game keeps 40 items in the stash (80 with its two tree nodes) and turns any new item past that into ore at once. That is why a run with 93 new items could leave you with a pile of ore instead. Now the stash grows by tabs: up to 8 tabs of 60 places each, 520 places in all (560 with the tree nodes). The tabs cost 20K, 60K, 180K, 540K, 1.6M, 4.9M, 15M and 44M gold.
+
+The grid stays the game's own and shows one page at a time. **< 1/6 >** in the stash header turns the pages (also **[** / **]**, PgUp / PgDn and the wheel over the grid), and **+** next to it buys the next tab (press it twice). Locking, salvaging and wearing items work as before, and "salvage all" acts on every page.
+
+<img src="images/stash-tabs.png" alt="The stash with tabs and pages" width="100%">
+
+<img src="images/h-chestlevels.png" alt="The chest past Diamond" width="100%">
+
+The game's chest ends at Diamond: 2.25 times the chest target pays ×2 gold. A strong warband fills it 15 to 30 times over, so ten more levels go on top. Each one needs twice as much gold in the chest as the one before:
+
+| Level | Chest needs | Chest gold | Bags |
+|---|---|---|---|
+| +1 Emerald | 4.5 × the target | ×2.2 | |
+| +2 Ruby | 9 × | ×2.4 | 1 |
+| +3 Azure | 18 × | ×2.6 | 1 |
+| +4 Amethyst | 36 × | ×2.8 | 2 |
+| +5 Amber | 72 × | ×3.0 | 2 |
+| +6 Mithril | 144 × | ×3.2 | 3, Rare or better |
+| +7 Onyx | 288 × | ×3.4 | 3, Rare or better |
+| +8 Starry | 576 × | ×3.6 | 4, Epic or better |
+| +9 Solar | 1,152 × | ×3.8 | 4, Epic or better |
+| +10 Prismatic | 2,304 × | ×4.0 | 5, one of them Legendary |
+
+- A run opens at most one level above your best, so +10 takes ten runs at least. Levels you have already opened count at once.
+- Every level opened gives +1 % kill gold for good, up to +10 %.
+- The levels work wherever the game has Diamond (from stage 7), in plain runs and in the Depths, but not in Endless mode. For the game the chest stays Diamond, so Steam achievements see nothing new.
+
+<img src="images/chest-levels.png" alt="A chest level past Diamond on the run results" width="100%">
+
+**Fixed in 1.4:**
+
+- **Card check.** Every card of the mod was checked, and twenty were fixed. With the Golden Fleece golden slimes really stand still now; the Lords' cards work; Motley Pack, Golden Age, Philosopher's Stone and Alpha no longer pay three times too much; Bubble Guard blocks a real boss slam; Commotion no longer resets a running event; Tripwire and Sea Foam have a cap, and their text shows it.
+- **Purple items** were not salvaged by the loot filter: one empty socket kept an Epic item, though every runeword needs two sockets or more. The tooltip now says why the filter leaves an item.
+- **White glare** on gear slots 5–9 of the warband screen.
+- **The shop** says how much gold or ore is missing for Astral Tear and Sky Shard.
+- **The run results** no longer run lines into each other.
+- **The Bestiary** page number no longer covers the Settings tab.
+
+Seven new feats come with the dawn, in a group of their own (85 in all).
 Version 1.3 turns the Bestiary into something you use, not only read. The slime kinds you have hunted can come along as companions, sets of Bestiary entries give lasting bonuses, and the hero cards show every gear slot.
 
 <img src="images/h-companions.png" alt="Companions" width="100%">
@@ -259,18 +347,18 @@ There are 15 runes in three rows: minor, middle and great. A rune adds a line to
 
 <img src="images/h-feats.png" alt="Feats and the Chronicle" width="100%">
 
-The mod has 78 feats of its own: six groups of ten (Depths, Bosses, Loot, Runes, Bestiary and Stars), six in the Lords group from 1.1, six in the Workshop group from 1.2 and six in the Companions group from 1.3. They check themselves, and whatever your save has already done counts at once. Feats live only inside the mod and never touch Steam achievements.
+The mod has 85 feats of its own: six groups of ten (Depths, Bosses, Loot, Runes, Bestiary and Stars), six in the Lords group from 1.1, six in the Workshop group from 1.2, six in the Companions group from 1.3 and seven in the Dawn group from 1.4. They check themselves, and whatever your save has already done counts at once. Feats live only inside the mod and never touch Steam achievements.
 
-Each feat is worth 10, 25 or 50 points, 1890 in all. Points bring titles, more kill gold and extra Keyring slots, and the Chronicle next to the feats keeps your records.
+Each feat is worth 10, 25 or 50 points, 2070 in all. Points bring titles, more kill gold and extra Keyring slots, and the Chronicle next to the feats keeps your records.
 
 <img src="images/feats.png" alt="Feats" width="100%">
 
 Feats are in section 7 of screen **B**. Rewards:
 
-- **Titles**: Seeker (50 points), Pathfinder (200), Treasure Hunter (400), Depth Conqueror (700), Keeper of the Treasury (1000), and Legend of the Treasury for all 78 feats.
-- **+1 % kill gold** for every 10 feats, up to +7 %.
+- **Titles**: Seeker (50 points), Pathfinder (200), Treasure Hunter (400), Depth Conqueror (700), Keeper of the Treasury (1000), and Legend of the Treasury for all 85 feats.
+- **+1 % kill gold** for every 10 feats, up to +8 %.
 - **One more Keyring slot** at 300 points and another at 800, up to 14 keys.
-- **A golden frame** for screen B once all 78 feats are done.
+- **A golden frame** for screen B once all 85 feats are done.
 
 The **Chronicle** is the last tab of the feats section (**A** / **D** to get there):
 
@@ -309,13 +397,13 @@ Every boss has its own boss card. Endless mode and the "game finished" achieveme
 
 Any slime can show up as a **Champion** (from stage 2), a **Rare** (from stage 4) or a **Named** monster (from stage 6). Elites are bigger and tougher, pay more gold and drop bags with items, and a plate above each one shows its rank and affixes.
 
-Twenty-five new slime kinds have their own habits. The Sapphire slime runs off the field but pays 50 times the gold, the Slime Prince grows into a king after 10 seconds, and the Nugget knocks out a coin with every hit.
+Twenty-nine new slime kinds have their own habits (four of them come only at dawn, see 1.4). The Sapphire slime runs off the field but pays 50 times the gold, the Slime Prince grows into a king after 10 seconds, and the Nugget knocks out a coin with every hit.
 
 <img src="images/elites.png" alt="Elites with their name plates" width="100%">
 
 - **15 affixes**: Fast, Armored, Stoneskin, Vampire, Splitter, Teleport, Bubble Shield, Frost, Ghost, Greedy, Vengeful, Summoner, Golden, Bottomless and Elusive.
 - **60 named monsters**, each with a name, colours and a fixed set of affixes.
-- **7 map events**: Goblin Raid, Elite Pack, Loot Meteor, Blood Moon, Caravan, Treasure Portal and Legend Hunt. Up to three events per run.
+- **7 map events**: Goblin Raid, Elite Pack, Loot Meteor, Blood Moon, Caravan, Treasure Portal and Legend Hunt. Up to three events per run. Stages 31–40 also get one of the three dawn events.
 
 <img src="images/goblin-raid.png" alt="Goblin Raid" width="100%">
 
@@ -348,7 +436,7 @@ More loot overall: Legendary items from stage 7, a guaranteed best-rarity bag ev
 
 <img src="images/h-cards.png" alt="Cards" width="100%">
 
-The mod adds 147 new cards with their own paintings: 80 family cards (16 of them Mythic, dropped only by the mod's special monsters), 14 boss cards and more.
+The mod adds 157 new cards with their own paintings: 80 family cards (16 of them Mythic, dropped only by the mod's special monsters), 24 boss cards and more.
 
 Every card, the game's included, now levels up to X: extra copies past 3 stars keep counting. The deck opens from stage 1 and grows to 10 card slots.
 
@@ -356,7 +444,7 @@ Every card, the game's included, now levels up to X: extra copies past 3 stars k
 
 <img src="images/h-tree.png" alt="Skill tree and shop" width="100%">
 
-The skill tree gets 193 new nodes in many lines: warband, forge, bestiary, living world, echoes, hourglass, arsenal, treasure hunting, deck and more. Many of them change how a run plays instead of adding a plain stat; for example, a new pack arrives when the field is cleared early.
+The skill tree gets 205 new nodes in many lines: warband, forge, bestiary, living world, echoes, dawn, hourglass, arsenal, treasure hunting, deck and more. Many of them change how a run plays instead of adding a plain stat; for example, a new pack arrives when the field is cleared early.
 
 Spare gold has places to go: five Masteries with 120 levels each, the Vault, Heat mode with stars and the Ore Cart. The shop gets 30 new wares, three of them for the forge, and every run is 60 seconds longer.
 
@@ -385,6 +473,7 @@ Before you uninstall, the mod gives back the gold, Slime Cores and Oridecon you 
 | **C** | Altar: join three of the same rune into the next one |
 | **P** | Altar: punch one more socket |
 | **B** / **Esc** | close |
+| **[** / **]**, **PgUp** / **PgDn** | the stash on the warband screen: turn the pages (the wheel over the grid works too) |
 
 ## Installation
 
@@ -397,8 +486,10 @@ Run `Install.cmd` again to update. If the game is installed somewhere Steam does
 ## Removal
 
 1. Open `<game folder>\BepInEx\config\local.chestsrain.mods.cfg` and set `PrepareForRemoval = true`.
-2. Start the game, wait for the main menu and quit. The mod refunds what you spent on its content, including the gold for key rerolls, Constellation resets, the rune altar, fusion and set reforge, and clears its data from the save. Enchanted lines are ordinary lines of the game and stay on your items, so the price of enchanting does not come back.
+2. Start the game, wait for the main menu and quit. The mod refunds what you spent on its content, including the gold for key rerolls, Constellation resets, the rune altar, fusion, set reforge and stash tabs, and clears its data from the save. Enchanted lines are ordinary lines of the game and stay on your items, so the price of enchanting does not come back.
 3. Run `Uninstall.cmd`. It backs up your save again and removes everything `Install.cmd` added.
+
+Without the mod the stash goes back to the game's 40 places (80 with its tree nodes). Items past that stay in the save, but while the stash is over its limit the game turns every new item into ore, so salvage or wear the extra items first.
 
 `Uninstall.cmd -Force` removes the mod without the refund. `Uninstall.cmd -RestoreSave` also puts back the save from the moment of installation (all progress since then is lost).
 
@@ -407,7 +498,7 @@ Run `Install.cmd` again to update. If the game is installed somewhere Steam does
 - Windows, Steam version of the game. Tested on the current Steam build (Unity 6000.0.46f1).
 - Steam Cloud keeps working: the mod's data lives inside the game's own save. If you play on another computer, install the mod there too, otherwise the game there drops the mod's content.
 - This is a fan mod. It is not made or endorsed by the developers of the game.
-- What comes next: stages 31–40 with new bosses, then weekly trials and Ascension. See the [roadmap](ROADMAP.md).
+- What comes next: ten professions with grades in 1.5, then weekly trials and Ascension. See the [roadmap](ROADMAP.md).
 
 ## License
 

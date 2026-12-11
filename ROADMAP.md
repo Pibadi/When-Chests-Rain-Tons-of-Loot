@@ -2,7 +2,7 @@
 
 # Treasury: roadmap
 
-What comes after 1.3 "Companions". Each update has one big theme and a handful of things you will notice in play.
+What comes after 1.4 "The Dawn Shore". Each update has one big theme and a handful of things you will notice in play.
 
 This is a plan, not a promise. Things may move between versions, change shape or be dropped if they do not play well. There are no dates.
 
@@ -11,8 +11,9 @@ This is a plan, not a promise. Things may move between versions, change shape or
 | 1.1 | Lords of the Depths | **released**: four Lords with trophies and boss cards, the key of the week, new key modifiers |
 | 1.2 | The Workshop | **released**: loot filter, enchanting, tier fusion, set reforge, marks on the stash |
 | 1.3 | Companions | **released**: tame slimes from the Bestiary, collections with lasting bonuses, all nine slots on the hero cards |
-| 1.4 | The Dawn Shore | stages 31–40, ten new bosses, new slimes and events |
-| 1.5 | Trials and Ascension | weekly trials with odd rules, a prestige rank on top of the Constellations |
+| 1.4 | The Dawn Shore | **released**: stages 31–40 with ten bosses and their cards, dawn slimes and events, stash tabs, ten chest levels past Diamond |
+| 1.5 | Professions | ten professions after the top rank of the hero lines, each with three grades |
+| 1.6 | Trials and Ascension | weekly trials with odd rules, a prestige rank on top of the Constellations |
 
 ## 1.1: Lords of the Depths (released)
 
@@ -32,17 +33,22 @@ Out on 11 December 2026: 25 companions tamed from the Bestiary with levels 1-10,
 
 One thing turned out differently from the plan: the named monsters are not tied to a region, so their collections go by count instead (20, 40 and all 60 met).
 
-## 1.4: The Dawn Shore
+## 1.4: The Dawn Shore (released)
 
-More of what 0.4 and 0.7 did: a new stretch of the map with its own enemies.
+Out on 11 December 2026: stages 31–40 at sunrise with ten bosses, their tricks and boss cards, four dawn slime kinds with their companions and a collection, three dawn events and the Dawn region of the skill tree. The Depths run on the new stages too, with the dawn bosses as Guardians. Players asked for more, and it came along: stash tabs (up to 520 places), ten chest levels past Diamond and a check of every card of the mod. See [New in 1.4](README.md#new-in-14-the-dawn-shore) on the mod page.
 
-- **Stages 31–40**: dawn versions of the maps after the Last Warden.
-- **Ten new bosses**, each with its own tricks and boss card.
-- **New slime kinds and three new events.**
-- **New family cards** and a new region of the skill tree.
-- The Depths can be run on the new stages too, with the new bosses as Guardians.
+One thing turned out differently from the plan: the dawn kinds have no family cards of their own yet.
 
-## 1.5: Trials and Ascension
+## 1.5: Professions
+
+Players asked for new hero professions. The mod cannot draw new heroes, but it can take the heroes you have further than the game does.
+
+- **Three professions for each hero line.** After the top rank of the archers, the mages and the swordsmen, the line picks one of three professions: Sniper, Falconer or Storm Archer; Pyromancer, Frost Mage or Chronomancer; Paladin, Berserker or Duelist. A profession can be changed later for half of what was paid.
+- **Three grades.** Grade I gives the profession its own trick, grade II makes it stronger, and grade III changes it, once the profession has done its own feat (for example, freeze 2,000 slimes).
+- **The tenth profession** brings back a branch of the rogue that is still in the game files but not in the game.
+- Heroes of a profession wear its colour and show its name on their cards.
+
+## 1.6: Trials and Ascension
 
 Something to come back to every week, and somewhere to go once the Constellations are deep.
 
@@ -54,7 +60,7 @@ Something to come back to every week, and somewhere to go once the Constellation
 
 ## Not planned
 
-- **New hero classes.** A new hero needs new drawings, animations and behaviour, which a mod cannot do well.
+- **New hero classes.** A new hero needs new drawings, animations and behaviour, which a mod cannot do well. Professions (1.5) build on the heroes the game has.
 - **Online leaderboards.** All records stay on your computer.
 - **Changes to Steam achievements or the DLC.** The mod's content does not unlock achievements, and the DLC check is never touched.
 
