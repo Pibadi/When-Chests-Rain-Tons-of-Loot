@@ -8,7 +8,7 @@ Treasury is a big content mod for **When Chests Rain Tons of Loot**. The base ga
 
 It plays like the original game: same slimes, same chests, same warband, just a lot more to chase. It works with the plain game (the Sandbox & Looks DLC is not needed), and all texts are in English and Russian.
 
-<p align="center"><a href="../../releases/latest"><b>Download version 1.4.1</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
+<p align="center"><a href="../../releases/latest"><b>Download version 1.5</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
 
 | | Base game | With Treasury |
 |---|---|---|
@@ -23,9 +23,11 @@ It plays like the original game: same slimes, same chests, same warband, just a 
 | Companions | none | 29 tamed slime kinds with levels, 11 collections |
 | Stash | 40 items (80 with the tree) | up to 520 places in 8 tabs (560 with the tree) |
 | Chest | up to Diamond, ×2 gold | ten more levels past Diamond, up to ×4 |
+| Professions | none | 9, three for each line, and the Rogue's chain |
 
 ## Contents
 
+- [New in 1.5: Professions](#new-in-15-professions): nine professions for the archers, mages and swords, the Rogue's chain, chest levels without the one-a-run limit, Heat on screen, the stash by tier, card stars by level, numbers past a billion
 - [New in 1.4: The Dawn Shore](#new-in-14-the-dawn-shore): stages 31–40 with ten dawn bosses, dawn slimes with their own cards (1.4.1) and events, the Dawn region of the tree, stash tabs, chest levels past Diamond, a check of every card
 - [New in 1.3: Companions](#new-in-13-companions): tame slimes, companion levels, collections with lasting bonuses, all nine slots on the hero cards
 - [New in 1.2: The Workshop](#new-in-12-the-workshop): loot filter, enchanting, fusion of tiers, set reforge, marks on the stash
@@ -33,6 +35,57 @@ It plays like the original game: same slimes, same chests, same warband, just a 
 - [New in 1.0: The Depths](#new-in-10-the-depths): the Depths, depth loot, Constellations, runes, feats and the Chronicle
 - [Everything else the mod adds](#everything-else-the-mod-adds): stages 21–30, elites and events, the Bestiary, gear, cards, the skill tree
 - [Keys](#keys) · [Installation](#installation) · [Removal](#removal) · [Good to know](#good-to-know) · [License](#license)
+
+## New in 1.5: Professions
+
+Version 1.5 gives every line of heroes a step past its last tier: a profession. It also drops the one-a-run limit of chest levels, puts Heat on screen, sorts the stash by tier, makes card stars show the level and gives names to numbers past a billion.
+
+<img src="images/h-prof.png" alt="Professions" width="100%">
+
+From stage 22 each line of the warband can take a profession. The three heroes of the line become one hero of the profession: the new hero keeps every upgrade of the line, hits 3.3 times as hard and has a trick that changes how the line fights. The next nodes of the chain bring the other two heroes back and make the profession stronger:
+
+| Node | From stage | Price | What it gives |
+|---|---|---|---|
+| Profession | 22 | 26M | one hero of the profession in place of the three heroes of the line |
+| Second hero | 23 | 23M | a second hero of the profession |
+| Third hero | 25 | 70M | a third hero of the profession |
+| Grade II | 28 | 250M | +40 % damage and a stronger trick |
+| Grade III | 33 | 2.5B | the trick at full strength; opens after a feat of the profession, and the node shows how far you are |
+
+| Line | Professions |
+|---|---|
+| Archers | **Sniper**: half as many shots, each one a Power Shot through the whole row, elites and bosses marked for all heroes. **Falconer**: a flock of falcons that hunts on its own and carries the coins on the ground to the chest. **Storm Archer**: the first hit of every arrow sends lightning into the slimes nearby. |
+| Mages | **Pyromancer**: chain jumps set slimes on fire, a burning slime explodes when it dies. **Ice Mage**: hits slow, quick hits freeze, frozen slimes take more from everyone. **Chronomancer**: winds the run back now and then, with a charge for the storm call. |
+| Swords | **Paladin**: holy ground where the swords strike, slimes on it take more, bosses on it heal less. **Berserker**: rage from sword kills, the swords swing faster. **Duelist**: double damage to elites, kings and bosses, a series of hits stuns the boss. |
+| Rogue | Two new nodes bring the second and the third Rogue back, then the game's own **Assassin** (finishes off slimes low on health) and, at grade III, the **Nightblade** with the death mark. |
+
+<img src="images/prof-jobchange.png" alt="A new profession on the job change screen" width="100%">
+
+- The new hero arrives with the game's job change screen (four stars, five at grade II, six at grade III) and drops into the next run.
+- A line has one profession at a time. To switch, click the first node of another profession twice within three seconds: the old profession is taken off and half of the gold paid for it comes back. The question and the answer show under the tabs of the tree.
+- The two mod nodes Swarm and Veteran of the mages moved two rows up, to make room for the mage professions.
+- Endless mode and the demo are as before: there are no professions there.
+- Steam achievements: the professions add none and unlock none. The Rogue's Assassin and Nightblade come only from the mod, so they do not count for the game's job change achievement.
+
+<img src="images/prof-run.png" alt="Professions in a run" width="100%">
+
+<img src="images/h-also15.png" alt="Heat, stash, stars, numbers" width="100%">
+
+**Chest levels without the limit.** In 1.4.0 and 1.4.1 a run opened at most one chest level above your best. Now a run gets the level its chest reached: a chest filled 60 times over is Amethyst (×2.8) at once, with its two bags and the rank for every level on the way. The results bar has thirteen gems (Silver, Gold, Diamond and the ten levels), and the run bar goes on past Diamond and names the level the chest is at.
+
+**Heat on screen.** The Heat chosen with **F** used to show only as a note that the skill tree never drew. Now it sits above the Go button (HEAT 2 OF 6 · F to switch), and after each **F** it lights up with what the level does to slimes and gold.
+
+<img src="images/heat-badge.png" alt="Heat above the Go button" width="100%">
+
+**The stash by tier.** The stash now lies from the best tier to the worst, and within a tier by rarity and power. The game's own order (the order the items came in) is one switch away: **B**, Workshop, Loot filter, Stash order.
+
+**Card stars show the level.** Past 3 stars a card goes on to level X, and its numbers grow with it. Now the stars change one at a time: IV, V and VI turn one, two and three of them purple, VII, VIII and IX turn them red the same way, and X makes them rainbow.
+
+<img src="images/card-stars.png" alt="Card stars from level III to X" width="100%">
+
+**Numbers past a billion.** The game has no name for anything above B, so the damage of a late run read 145503.05B and ran over the per cent on the damage meter of the run results. Now T, Qa, Qi and the rest follow B (145.50T), and the damage meter keeps every number to three figures (58.4T).
+
+<img src="images/damage-meter.png" alt="The damage meter of the run results with big numbers" width="100%">
 
 ## New in 1.4: The Dawn Shore
 
@@ -109,7 +162,8 @@ The game's chest ends at Diamond: 2.25 times the chest target pays ×2 gold. A s
 | +9 Solar | 1,152 × | ×3.8 | 4, Epic or better |
 | +10 Prismatic | 2,304 × | ×4.0 | 5, one of them Legendary |
 
-- A run opens at most one level above your best, so +10 takes ten runs at least. Levels you have already opened count at once.
+- A run gets the level its chest reaches: a chest filled 40 times over is Amethyst right away. (In 1.4.0 and 1.4.1 a run opened one new level at most; 1.5 dropped that limit.)
+- The bar on the run results has thirteen gems: Silver, Gold, Diamond and the ten levels. In a run, once the chest is Diamond, its bar starts over with the ten levels and names the level the chest is at.
 - Every level opened gives +1 % kill gold for good, up to +10 %.
 - The levels work wherever the game has Diamond (from stage 7), in plain runs and in the Depths, but not in Endless mode. For the game the chest stays Diamond, so Steam achievements see nothing new.
 
@@ -204,6 +258,8 @@ The Workshop is section 8 of screen **B**. **Q** / **E** switch between its four
 **Set reforge.** A set piece becomes another piece of the same set: armor, helmet, ring, gloves or belt. Its tier, seal, runes and lines stay; only the kind and its built-in property change. It costs 30 ore plus 10 for each tier. Take the piece off before you reforge it.
 
 **Marks on the stash.** Items with a tier get a small diamond of the tier's colour in the corner of their cell, and items with sockets get a dot for each socket (a light dot holds a rune). The game's own "better" arrow stays visible. The marks can be switched off in the loot filter part.
+
+**Stash order** (1.5). The game lays the stash out in the order the items came in, so the best ones got lost among the rest. The mod puts the best tier first, then the lower ones, and within a tier sorts by rarity and power. The game's own order is one switch away in the loot filter part.
 
 <img src="images/stash-marks.png" alt="Marks on the stash" width="100%">
 
@@ -442,7 +498,7 @@ More loot overall: Legendary items from stage 7, a guaranteed best-rarity bag ev
 
 The mod adds 197 new cards with their own paintings: 120 family cards (40 of them for the four dawn slimes; 24 Mythic ones drop only from the mod's special monsters), 24 boss cards and more.
 
-Every card, the game's included, now levels up to X: extra copies past 3 stars keep counting. The deck opens from stage 1 and grows to 10 card slots.
+Every card, the game's included, now levels up to X: extra copies past 3 stars keep counting. The stars show the level: IV, V and VI turn one, two and three of them purple, VII to IX turn them red one by one, and X makes them rainbow. The deck opens from stage 1 and grows to 10 card slots.
 
 <img src="images/cards.png" alt="Some of the mod's cards" width="100%">
 
@@ -478,6 +534,7 @@ Before you uninstall, the mod gives back the gold, Slime Cores and Oridecon you 
 | **P** | Altar: punch one more socket |
 | **B** / **Esc** | close |
 | **[** / **]**, **PgUp** / **PgDn** | the stash on the warband screen: turn the pages (the wheel over the grid works too) |
+| **F** | on the skill tree: switch the Heat (it shows above the Go button) |
 
 ## Installation
 

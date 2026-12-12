@@ -2,7 +2,7 @@
 
 # Treasury: roadmap
 
-What comes after 1.4 "The Dawn Shore". Each update has one big theme and a handful of things you will notice in play.
+What comes after 1.5 "Professions". Each update has one big theme and a handful of things you will notice in play.
 
 This is a plan, not a promise. Things may move between versions, change shape or be dropped if they do not play well. There are no dates.
 
@@ -12,7 +12,7 @@ This is a plan, not a promise. Things may move between versions, change shape or
 | 1.2 | The Workshop | **released**: loot filter, enchanting, tier fusion, set reforge, marks on the stash |
 | 1.3 | Companions | **released**: tame slimes from the Bestiary, collections with lasting bonuses, all nine slots on the hero cards |
 | 1.4 | The Dawn Shore | **released**: stages 31–40 with ten bosses and their cards, dawn slimes with 40 cards (1.4.1) and events, stash tabs, ten chest levels past Diamond |
-| 1.5 | Professions | ten professions after the top rank of the hero lines, each with three grades |
+| 1.5 | Professions | **released**: nine professions for the archers, mages and swords with three grades each, the Rogue's chain, chest levels without the one-a-run limit, Heat on screen, the stash by tier |
 | 1.6 | Trials and Ascension | weekly trials with odd rules, a prestige rank on top of the Constellations |
 
 ## 1.1: Lords of the Depths (released)
@@ -39,14 +39,11 @@ Out on 11 December 2026: stages 31–40 at sunrise with ten bosses, their tricks
 
 The dawn kinds came without family cards of their own; they followed in 1.4.1: ten cards for each of the four slimes, 40 in all with their own paintings, dropped only by their slime.
 
-## 1.5: Professions
+## 1.5: Professions (released)
 
-Players asked for new hero professions. The mod cannot draw new heroes, but it can take the heroes you have further than the game does.
+Out on 12 December 2026: three professions for each of the archers, the mages and the swords, with grades II and III, and the Rogue's chain of the game files brought back. Heroes of a profession wear its colour and show its name. Players asked for more, and it came along: chest levels without the one-a-run limit, Heat above the Go button, the stash sorted by tier, card stars that show the level and names for numbers past a billion. See [New in 1.5](README.md#new-in-15-professions) on the mod page.
 
-- **Three professions for each hero line.** After the top rank of the archers, the mages and the swordsmen, the line picks one of three professions: Sniper, Falconer or Storm Archer; Pyromancer, Frost Mage or Chronomancer; Paladin, Berserker or Duelist. A profession can be changed later for half of what was paid.
-- **Three grades.** Grade I gives the profession its own trick, grade II makes it stronger, and grade III changes it, once the profession has done its own feat (for example, freeze 2,000 slimes).
-- **The tenth profession** brings back a branch of the rogue that is still in the game files but not in the game.
-- Heroes of a profession wear its colour and show its name on their cards.
+Two things turned out differently from the plan. A profession does not come on top of the three heroes of a line: the three become one hero who hits 3.3 times as hard, and two more nodes bring the second and the third hero back. And the Rogue got no profession of its own: its nodes bring the second and the third Rogue back, then the game's Assassin and the Nightblade.
 
 ## 1.6: Trials and Ascension
 
